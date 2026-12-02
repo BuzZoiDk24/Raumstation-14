@@ -5,7 +5,10 @@ ent-ActionChangelingRapidRecovery = Schnelle Regeneration
         Benötigt 10 Chemikalien.
 ent-VirtualLight = Virtuelle Lichtquelle
     .gender = feminine
+    .desc = { "" }
 ent-StatusEffectFastMetabolism = Beschleunigter Stoffwechsel
     .gender = masculine
+    .desc = { "" }
 ent-StatusEffectGlowing = Leuchten
     .gender = neuter
+    .desc = { "" }
