@@ -76,3 +76,7 @@ seeds-bloonion-name = Ballonzwiebeln
 
 seeds-aloe-ignis-name = Feueraloe
 seeds-dragontail-name = Drachenschwanz
+
+seeds-sunflower-name = Sonnenblumen
+seeds-solarflower-name = Solarblumen
+seeds-shadowflower-name = Schattenblumen

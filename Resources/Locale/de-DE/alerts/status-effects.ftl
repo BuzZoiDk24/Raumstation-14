@@ -18,3 +18,6 @@ alerts-blind-desc = You can't quite make out what's happening around you.
 
 alerts-frail-name = [color=yellow]Geschwächt[/color]
 alerts-mild-frail-desc = Du bist [color=yellow]geschwächt[/color]! Körperliche Verletzungen und Verbrennungen setzen dir stärker zu.
+
+alerts-rushed-metabolism-name = Beschleunigter Stoffwechsel
+alerts-rushed-metabolism-desc = Dein Stoffwechsel ist beschleunigt. Chemikalien wirken in deinem Körper schneller.

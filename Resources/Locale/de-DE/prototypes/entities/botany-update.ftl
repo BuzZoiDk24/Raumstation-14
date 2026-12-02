@@ -1,0 +1,22 @@
+# Neue Pflanzen, Samen und Fähigkeiten aus dem Wizden-Update.
+ent-FoodSunflower = Sonnenblume
+    .gender = feminine
+    .desc = Eine große Blume voller natürlicher Öle.
+ent-FoodSolarflower = Solarblume
+    .gender = feminine
+    .desc = Eine große Blume voller schimmernder Flüssigkeit. Ein kleiner Knick bringt sie zum Leuchten.
+ent-FoodShadowflower = Schattenblume
+    .gender = feminine
+    .desc = Eine große Blume mit einem Kern aus Dunkelheit.
+ent-SunflowerSeeds = Sonnenblumensamenpackung
+    .gender = feminine
+ent-SolarflowerSeeds = Solarblumensamenpackung
+    .gender = feminine
+ent-ShadowflowerSeeds = Schattenblumensamenpackung
+    .gender = feminine
+ent-SunflowerPlants = Sonnenblume
+    .gender = feminine
+ent-SolarflowerPlants = Solarblume
+    .gender = feminine
+ent-ShadowflowerPlants = Schattenblume
+    .gender = feminine

@@ -4,22 +4,31 @@
               HorizontalExpand="True"
               Visible="True">
     <PanelContainer StyleClasses="BackgroundPanel" HorizontalExpand="True">
-        <BoxContainer Orientation="Vertical"
-                      HorizontalExpand="True">
-            <RichTextLabel Name="RewardLabel" HorizontalExpand="True"/>
-            <RichTextLabel Name="ManifestLabel" HorizontalExpand="True"/>
+        <BoxContainer Orientation="Vertical" HorizontalExpand="True">
+            <RichTextLabel Name="RewardLabel" HorizontalExpand="True" />
+            <RichTextLabel Name="ManifestLabel" HorizontalExpand="True" />
+            <RichTextLabel Name="StatusLabel" HorizontalExpand="True" />
+            <RichTextLabel Name="ClaimedByLabel" HorizontalExpand="True" />
             <BoxContainer Orientation="Horizontal" Margin="0 5 0 0">
-                <RichTextLabel Name="IdLabel" HorizontalExpand="True"/>
+                <RichTextLabel Name="IdLabel" HorizontalExpand="True" />
                 <Button Name="PrintButton"
                         Text="{Loc 'bounty-console-label-button-text'}"
-                        StyleClasses="OpenRight"/>
+                        StyleClasses="OpenRight" />
                 <Button Name="SkipButton"
                         Text="{Loc 'bounty-console-skip-button-text'}"
-                        StyleClasses="OpenLeft"/>
+                        StyleClasses="OpenLeft" />
             </BoxContainer>
-            <controls:Separator StyleClasses="LowDivider" Margin="5 10 5 10"/>
-            <BoxContainer>
-                <RichTextLabel Name="DescriptionLabel" HorizontalExpand="True"/>
+            <BoxContainer Orientation="Horizontal" Margin="0 5 0 0">
+                <Button Name="ClaimButton"
+                        Text="{Loc 'bounty-console-claim-button-text'}"
+                        StyleClasses="OpenRight" />
+                <OptionButton Name="BountyStatusSelector"
+                              StyleClasses="OpenLeft"
+                              HorizontalExpand="True" />
+            </BoxContainer>
+            <controls:Separator StyleClasses="LowDivider" Margin="5 10 5 10" />
+            <BoxContainer HorizontalExpand="True">
+                <RichTextLabel Name="DescriptionLabel" HorizontalExpand="True" />
             </BoxContainer>
         </BoxContainer>
     </PanelContainer>
