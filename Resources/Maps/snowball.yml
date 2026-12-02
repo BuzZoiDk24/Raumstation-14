@@ -4493,7 +4493,7 @@ entities:
       pos: 99.5,87.5
     - type: DeviceLinkSource
       linkedPorts:
-        19011:
+        19010:
         - source: DoorStatus
           sink: InputA
         - source: DockStatus
