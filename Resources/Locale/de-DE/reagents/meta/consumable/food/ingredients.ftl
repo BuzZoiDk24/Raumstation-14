@@ -39,3 +39,6 @@ reagent-desc-capsaicin-oil = Capsaicinöl kommt in verschiedenen scharfen Chilis
 
 reagent-name-frost-oil = Frostöl
 reagent-desc-frost-oil = Frostöl kommt in Frostchilis vor, einer seltenen Chilimutation.
+
+reagent-name-solar-oil = Solaröl
+reagent-desc-solar-oil = Ein zähflüssiges, natürliches Öl mit leuchtenden Eigenschaften aus Solarblumen. Sein wärmefreisetzendes Nebenprodukt kann den Körper erwärmen und Pflanzen an heißere Umgebungen anpassen.

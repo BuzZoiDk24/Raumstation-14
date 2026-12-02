@@ -172,3 +172,7 @@ food-sequence-skewer-gen = {$content} kebab
 
 food-sequence-content-aloe-ignis = Feueraloe
 food-sequence-burger-content-aloe-ignis = Feueraloe
+
+food-sequence-content-sunflower = Sonnenblume
+food-sequence-content-solarflower = Solarblume
+food-sequence-content-shadowflower = Schattenblume

@@ -112,3 +112,6 @@ reagent-desc-apotheosotic-extract = Ein klumpiges Pulver, das aus apotheosotisch
 
 reagent-name-ignisol = Ignisol
 reagent-desc-ignisol = Ein flüchtiger medizinischer Extrakt, der Erfrierungen behandelt, indem er die Körpertemperatur rasch erhöht. Leicht entzündlich und kann bei Überdosierung zu Überhitzung führen.
+
+reagent-name-hypersomnolene = Hypersomnolen
+reagent-desc-hypersomnolene = Eine beruhigende Chemikalie, die den Stoffwechsel im Schlaf stark beschleunigt. Wird häufig intravenösen Medikamenten zugesetzt, um die Genesung zu beschleunigen.
