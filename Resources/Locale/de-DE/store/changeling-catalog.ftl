@@ -47,10 +47,14 @@ changeling-catalog-hemotoxin-sting-name = Hemotoxinstich
 changeling-catalog-hemotoxin-sting-desc = Schädigt die Blutzellen des Ziels massiv. Leicht zu bemerken, aber ohne Behandlung lebensgefährlich. Kann auch gegen uns selbst eingesetzt werden.
 
 changeling-catalog-horror-form-name = Schreckensform
-changeling-catalog-horror-form-desc = Wir verwandeln uns in ein nahezu unaufhaltsames Ungetüm. Diese Fähigkeit ist kräftezehrend und verbraucht DNA-Punkte. Sobald uns die DNA ausgeht, werden wir aus dieser Form gezwungen und betäubt. Für den Kauf müssen wir 3 Körper verschlungen haben.
+changeling-catalog-horror-form-desc = Wir verwandeln uns in ein nahezu unaufhaltsames Ungetüm. Unsere DNA-Punkte bestimmen die Dauer dieser Form. Durch schnelles Verschlingen weiterer Körper können wir sie verlängern, auch wenn wir keine zusätzlichen Identitäten speichern können. Wenn die Zeit abläuft, werden wir zurückverwandelt und betäubt. Für den Kauf müssen wir 3 Körper verschlungen haben.
 
 changeling-catalog-health-sense-name = Gesundheitssinn [EXPERIMENTELL]
 changeling-catalog-health-sense-desc = Ermöglicht uns, den Gesundheitszustand aller Personen in unserer Nähe wie mit einem medizinischen HUD wahrzunehmen.
 changeling-catalog-rapid-recovery-name = Schnelle Regeneration [EXPERIMENTELL]
 changeling-catalog-rapid-recovery-desc = Verbraucht schnell Chemikalien, um Wunden zu heilen und Substanzen aus unserem Blutkreislauf zu entfernen. Besonders wirksam gegen körperliche Verletzungen, kaum gegen Verbrennungen.
     Verursacht Zittern und erhöht vorübergehend den erlittenen Schaden. Auch bewusstlos oder gefesselt einsetzbar.
+
+changeling-catalog-adaptive-camouflage-name = Adaptive Tarnung
+changeling-catalog-adaptive-camouflage-desc = Macht uns im Stillstand vollständig und in Bewegung teilweise unsichtbar. Verbraucht fortlaufend Chemikalien.
+    Auch bei Bewusstlosigkeit oder mit angelegten Handschellen einsetzbar.

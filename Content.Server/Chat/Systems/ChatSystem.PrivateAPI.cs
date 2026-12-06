@@ -198,6 +198,8 @@ public sealed partial class ChatSystem
         if (checkEmote)
             action = LocalizeEmoteChatInput(source, action);
 
+        var message = FormattedMessage.EscapeText(action);
+
         // Only localized common nouns explicitly opted in below get an article.
         // Overrides may be a person's name, independent of the entity's noun gender.
         var prototypeId = MetaData(ent).EntityPrototype?.ID;
@@ -208,7 +210,7 @@ public sealed partial class ChatSystem
             ("entityName", name),
             ("entity", ent),
             ("hasArticle", hasArticle ? "true" : "false"),
-            ("message", FormattedMessage.RemoveMarkupOrThrow(action)));
+            ("message", FormattedMessage.RemoveMarkupOrThrow(message)));
 
         SendInVoiceRange(ChatChannel.Emotes, action, wrappedMessage, source, range, author);
         if (!hideLog)
