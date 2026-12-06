@@ -4,27 +4,27 @@ ent-ClothingNeckBronzeheart = Bronzeherz-Medaille
     .number = singular
 
 ent-ClothingNeckCargomedal = Versorgungsmedaille
-    .desc = Für die beste Arbeit in der Versorgungsabteilung.
+    .desc = Wird an Besatzungsmitglieder verliehen, die in der Versorgungsabteilung außergewöhnliche Arbeit leisten.
     .gender = feminine
     .number = singular
 
 ent-ClothingNeckEngineermedal = Technikmedaille
-    .desc = Für die beste Arbeit in der Technikabteilung.
+    .desc = Wird an Besatzungsmitglieder verliehen, die in der Technikabteilung außergewöhnliche Arbeit leisten.
     .gender = feminine
     .number = singular
 
 ent-ClothingNeckMedicalmedal = Medizinmedaille
-    .desc = Für die beste Arbeit in der Medizinabteilung.
+    .desc = Wird an Besatzungsmitglieder verliehen, die in der Medizinabteilung außergewöhnliche Arbeit leisten.
     .gender = feminine
     .number = singular
 
 ent-ClothingNeckSciencemedal = Forschungsmedaille
-    .desc = Für die beste Arbeit in der Forschungsabteilung.
+    .desc = Wird an Besatzungsmitglieder verliehen, die in der Forschungsabteilung außergewöhnliche Arbeit leisten.
     .gender = feminine
     .number = singular
 
 ent-ClothingNeckSecuritymedal = Sicherheitsmedaille
-    .desc = Für die beste Arbeit im Sicherheitsdienst.
+    .desc = Wird an Besatzungsmitglieder verliehen, die im Sicherheitsdienst außergewöhnliche Arbeit leisten.
     .gender = feminine
     .number = singular
 

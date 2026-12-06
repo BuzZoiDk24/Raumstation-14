@@ -23,3 +23,7 @@ vape-component-try-use-vape-forced-user = Du versuchst, { PROPER($target) ->
     } dazu zu bringen, an der E-Zigarette zu ziehen.
 vape-component-try-use-vape = Du versuchst, an der E-Zigarette zu ziehen.
 vape-component-vape-empty = Die E-Zigarette ist leer!
+
+vape-component-verb-text = Ziehen
+vape-component-verb-description-enabled = An { DE-ARTICLE($item, "dative") } { DE-NAME($item, "dative", "weak") } ziehen.
+vape-component-verb-description-empty = { CAPITALIZE(THE($item)) } ist leer!

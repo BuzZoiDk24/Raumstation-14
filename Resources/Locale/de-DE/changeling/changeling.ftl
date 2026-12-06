@@ -81,3 +81,5 @@ changeling-fleshtomb-not-dead = Wir können nur eine Leiche einhüllen.
 changeling-rapid-recovery-dead = Wir sind nicht stark genug.
 changeling-rapid-recovery-in-horror-form = Unsere Gestalt heilt bereits sehr schnell.
 changeling-rapid-recovery-doafter = [color=red]Das Fleisch von { NAME($user) } windet sich und zuckt![/color]
+
+changeling-adaptive-camouflage-in-horror-form = Wir haben es nicht nötig, uns zu verstecken!
