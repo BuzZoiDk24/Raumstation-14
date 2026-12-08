@@ -53,3 +53,15 @@ id-card-access-level-borg = Cyborg
 id-card-access-level-basic-silicon = Roboter
 
 id-card-access-level-basic-xenoborg = Xenoborg
+
+id-card-access-group-command = Stationsleitung
+id-card-access-group-cargo = Versorgung
+id-card-access-group-engineering = Technik
+id-card-access-group-medical = Medizin
+id-card-access-group-research = Forschung
+id-card-access-group-security = Sicherheitsdienst
+id-card-access-group-armory = Waffenkammer
+id-card-access-group-service = Stationsservice
+id-card-access-group-silicon = Siliziumwesen
+id-card-access-group-all-access = Vollzugriff
+id-card-access-group-general = Allgemein

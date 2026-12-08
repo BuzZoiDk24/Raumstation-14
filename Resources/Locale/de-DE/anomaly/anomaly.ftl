@@ -81,8 +81,6 @@ anomaly-generator-charges = {$charges ->
 }
 anomaly-generator-announcement = Eine Anomalie wurde erzeugt!
 
-anomaly-command-pulse = Löst einen Puls der ausgewählten Anomalie aus
-anomaly-command-supercritical = Löst eine überkritische Reaktion der ausgewählten Anomalie aus
 
 # Hinweis am unteren Fensterrand
 anomaly-generator-flavor-left = Die Anomalie kann im Bedienpersonal entstehen.

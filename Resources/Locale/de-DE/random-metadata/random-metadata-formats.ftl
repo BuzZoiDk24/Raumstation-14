@@ -31,3 +31,6 @@ name-format-ert-corpsman = Corpsman {$part0}
 name-format-book = {$part0} {$part1}
 
 name-format-nuclear-operation = {$part0} {$part1}
+
+name-format-cburn = Spezialist {$part0}
+name-format-deathsquad = Oberst {$part0}

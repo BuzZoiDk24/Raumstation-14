@@ -83,3 +83,5 @@ changeling-rapid-recovery-in-horror-form = Unsere Gestalt heilt bereits sehr sch
 changeling-rapid-recovery-doafter = [color=red]Das Fleisch von { NAME($user) } windet sich und zuckt![/color]
 
 changeling-adaptive-camouflage-in-horror-form = Wir haben es nicht nötig, uns zu verstecken!
+
+changeling-action-fail-on-fire = Das können wir nicht tun, solange wir brennen!
