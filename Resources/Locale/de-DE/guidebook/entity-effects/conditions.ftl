@@ -106,3 +106,9 @@ entity-condition-guidebook-bloodlevel =
     }
 
 entity-condition-guidebook-is-sleeping-condition = schlafend
+
+entity-condition-guidebook-on-fire-condition =
+    die Kreatur { $inverted ->
+        [true] nicht brennt
+       *[false] brennt
+    }
