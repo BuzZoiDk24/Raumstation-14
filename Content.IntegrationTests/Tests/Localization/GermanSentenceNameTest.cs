@@ -1,6 +1,7 @@
 using System.Globalization;
 using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Fixtures.Attributes;
+using Content.Shared.Labels.EntitySystems;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Localization;
 using Robust.Shared.Map;
@@ -21,6 +22,18 @@ public sealed class GermanSentenceNameTest : GameTest
     [TestCase("ClothingUniformJumpsuitColorGrey", "Grauer Overall", "den grauen Overall", "einen grauen Overall", "dem grauen Overall")]
     [TestCase("ClothingUniformJumpskirtColorGrey", "Graues Uniformkleid", "das graue Uniformkleid", "ein graues Uniformkleid", "dem grauen Uniformkleid")]
     [TestCase("PortableFlasher", "Mobile Blendfalle", "die mobile Blendfalle", "eine mobile Blendfalle", "der mobilen Blendfalle")]
+    [TestCase("LargeBeaker", "Großes Becherglas", "das große Becherglas", "ein großes Becherglas", "dem großen Becherglas")]
+    [TestCase("PowerCellSmallNuclear", "Kleine Kernenergiezelle", "die kleine Kernenergiezelle", "eine kleine Kernenergiezelle", "der kleinen Kernenergiezelle")]
+    [TestCase("PortableRecharger", "Tragbares Ladegerät", "das tragbare Ladegerät", "ein tragbares Ladegerät", "dem tragbaren Ladegerät")]
+    [TestCase("GoldenPersonalAI", "Goldenes persönliches KI-Gerät", "das goldene persönliche KI-Gerät", "ein goldenes persönliches KI-Gerät", "dem goldenen persönlichen KI-Gerät")]
+    [TestCase("DimLightBulb", "Schwache Glühbirne", "die schwache Glühbirne", "eine schwache Glühbirne", "der schwachen Glühbirne")]
+    [TestCase("CrayonOrange", "Orangefarbener Wachsmalstift", "den orangefarbenen Wachsmalstift", "einen orangefarbenen Wachsmalstift", "dem orangefarbenen Wachsmalstift")]
+    [TestCase("ScalpelAdvanced", "Verbessertes Skalpell", "das verbesserte Skalpell", "ein verbessertes Skalpell", "dem verbesserten Skalpell")]
+    [TestCase("CheapLighter", "Billiges Feuerzeug", "das billige Feuerzeug", "ein billiges Feuerzeug", "dem billigen Feuerzeug")]
+    [TestCase("BodyBag", "Leichensack", "den Leichensack", "einen Leichensack", "dem Leichensack")]
+    [TestCase("AmeJar", "AME-Brennstoffbehälter", "den AME-Brennstoffbehälter", "einen AME-Brennstoffbehälter", "dem AME-Brennstoffbehälter")]
+    [TestCase("Pill", "Tablette", "die Tablette", "eine Tablette", "der Tablette")]
+    [TestCase("CloningPodMachineCircuitboard", "Maschinenplatine (Klonkapsel)", "die Maschinenplatine (Klonkapsel)", "eine Maschinenplatine (Klonkapsel)", "der Maschinenplatine (Klonkapsel)")]
     public async Task FixedAdjectiveNames(string prototype, string display, string definite,
         string indefinite, string dative)
     {
@@ -51,6 +64,39 @@ public sealed class GermanSentenceNameTest : GameTest
                 // Renaming must not restore the localized prototype name.
                 entities.System<MetaDataSystem>().SetEntityName(item.Value, "Rüdiger");
                 Assert.That(loc.GetString("test-de-fixed-name-bare", ("entity", item.Value)), Is.EqualTo("Rüdiger"));
+            }
+            finally
+            {
+                if (item != null)
+                    entities.DeleteEntity(item.Value);
+                if (previousCulture != null)
+                    loc.SetCulture(previousCulture);
+            }
+        });
+    }
+
+    [Test]
+    public async Task LabelsSurviveTranslatedItemNamesAndRenaming()
+    {
+        await Pair.Server.WaitAssertion(() =>
+        {
+            var loc = Pair.Server.ResolveDependency<ILocalizationManager>();
+            var entities = Pair.Server.ResolveDependency<IEntityManager>();
+            var previousCulture = loc.DefaultCulture;
+            EntityUid? item = null;
+            try
+            {
+                loc.SetCulture(CultureInfo.GetCultureInfo("de-DE"));
+                item = entities.SpawnEntity("PillDexalin", MapCoordinates.Nullspace);
+                Assert.That(loc.GetEntityData("PillDexalin").Name, Is.EqualTo("Tablette"));
+                entities.System<LabelSystem>().Label(item.Value, "Charge 42");
+                Assert.That(entities.GetComponent<MetaDataComponent>(item.Value).EntityName,
+                    Is.EqualTo("Tablette (Charge 42)"));
+                entities.System<MetaDataSystem>().SetEntityName(item.Value, "Rüdiger");
+                Assert.That(entities.GetComponent<MetaDataComponent>(item.Value).EntityName,
+                    Is.EqualTo("Rüdiger (Charge 42)"));
+                Assert.That(loc.GetString("test-de-fixed-name-bare", ("entity", item.Value)),
+                    Is.EqualTo("Rüdiger (Charge 42)"));
             }
             finally
             {
