@@ -1,43 +1,43 @@
-changeling-catalog-arm-blade-name = Retractable Armblade
-changeling-catalog-arm-blade-desc = Transform your arm into a terrifying blade made of flesh and bone. Can double as means of prying open powered doors. Can be toggled.
+changeling-catalog-arm-blade-name = Einziehbare Armklinge
+changeling-catalog-arm-blade-desc = Wir verwandeln unseren Arm in eine furchterregende Klinge aus Fleisch und Knochen. Damit können wir auch mit Strom versorgte Türen aufhebeln. Lässt sich ein- und ausfahren.
 
-changeling-catalog-flesh-clothing-name = Flesh Clothing
-changeling-catalog-flesh-clothing-desc = Your body's surface will adapt to mirror the clothing of any person you are transforming into. However, these clothing items are non-functional and will make you easy to identify as a changeling if someone tries to remove them. Can be toggled.
+changeling-catalog-flesh-clothing-name = Fleischkleidung
+changeling-catalog-flesh-clothing-desc = Unsere Körperoberfläche bildet auch die Kleidung der Person nach, in die wir uns verwandeln. Diese Kleidungsstücke haben jedoch keine Funktion und verraten uns leicht als Changeling, wenn jemand versucht, sie auszuziehen. Lässt sich ein- und ausschalten.
 
-changeling-catalog-voice-mimic-name = Voice Mimicry
-changeling-catalog-voice-mimic-desc = Change your vocal coords at will to imitate existing (and imaginary) crew members. Perfect for luring in prey.
+changeling-catalog-voice-mimic-name = Stimmenimitation
+changeling-catalog-voice-mimic-desc = Wir verändern unsere Stimmbänder nach Belieben und ahmen vorhandene oder erfundene Besatzungsmitglieder nach. Perfekt, um Beute anzulocken.
 
-changeling-catalog-biodegrade-name = Biodegrade
-changeling-catalog-biodegrade-desc = You learn to utilize acid glands within your body to vomit acid over constraints, setting yourself free.
+changeling-catalog-biodegrade-name = Zersetzen
+changeling-catalog-biodegrade-desc = Wir lernen, mit unseren Säuredrüsen Säure auf unsere Fesseln zu erbrechen und uns so zu befreien.
 
-changeling-catalog-sting-dna-name = Extract DNA
-changeling-catalog-sting-dna-desc = Learn to utilize your stinger to absorb the identity of unsuspecting victims. Does not grant DNA to your store or count as devouring.
+changeling-catalog-sting-dna-name = DNA extrahieren
+changeling-catalog-sting-dna-desc = Wir entnehmen mit unserem Stachel unachtsamen Opfern ihre Identität. Dadurch erhalten wir keine DNA für unseren Vorrat; es zählt auch nicht als Verschlingen.
 
-changeling-catalog-blind-sting-name = Blind Sting
-changeling-catalog-blind-sting-desc = Causes eye damage and temporary blindness in the target. Good to escape or initiate a fight. Can be used on self.
+changeling-catalog-blind-sting-name = Blendstich
+changeling-catalog-blind-sting-desc = Schädigt die Augen des Ziels und lässt es vorübergehend erblinden. Gut zur Flucht oder um einen Kampf zu beginnen. Auch gegen uns selbst einsetzbar.
 
-changeling-catalog-cryogenic-sting-name = Cryogenic Sting
-changeling-catalog-cryogenic-sting-desc = Causes movement slowdown in the target. Perfect for keeping prey from running away. Can be used on self.
+changeling-catalog-cryogenic-sting-name = Kältestich
+changeling-catalog-cryogenic-sting-desc = Verlangsamt die Bewegung des Ziels. Perfekt, damit uns die Beute nicht entkommt. Auch gegen uns selbst einsetzbar.
 
-changeling-catalog-lethal-sting-name = Lethal Sting
-changeling-catalog-lethal-sting-desc = Causes very slow damage to the target. Useless in combat, but ensures they will require medical attention. Can be used on self.
+changeling-catalog-lethal-sting-name = Tödlicher Stich
+changeling-catalog-lethal-sting-desc = Fügt dem Ziel sehr langsam Schaden zu. Im Kampf nutzlos, sorgt aber dafür, dass es medizinische Hilfe braucht. Auch gegen uns selbst einsetzbar.
 
-changeling-catalog-mute-sting-name = Mute Sting
-changeling-catalog-mute-sting-desc = Causes the target to be incapable of speech. Imperceptible until the target tries to speak. Can be used on self.
+changeling-catalog-mute-sting-name = Stummstich
+changeling-catalog-mute-sting-desc = Nimmt dem Ziel die Fähigkeit zu sprechen. Bleibt unbemerkt, bis es zu sprechen versucht. Auch gegen uns selbst einsetzbar.
 
-changeling-catalog-armblade-sting-name = Armblade Sting
-changeling-catalog-armblade-sting-desc = Causes the target to spontaneously grow a dulled armblade after a lengthy delay. Instant with increased duration when used on corpses. Can be used on self.
+changeling-catalog-armblade-sting-name = Armklingenstich
+changeling-catalog-armblade-sting-desc = Lässt dem Ziel nach längerer Verzögerung eine stumpfe Armklinge wachsen. Bei Leichen wirkt der Stich sofort und hält länger an. Auch gegen uns selbst einsetzbar.
 
-changeling-catalog-last-resort-name = Last Resort
-changeling-catalog-last-resort-desc = Gib your current body and escape as a weak head slug. If you infest a humanoid corpse, you can return to a full changeling body. Can only be bought when at least one body has been devoured.
+changeling-catalog-last-resort-name = Letzter Ausweg
+changeling-catalog-last-resort-desc = Zerfetzt unseren derzeitigen Körper und lässt uns als schwache Kopfschnecke entkommen. Übernehmen wir eine humanoide Leiche, können wir wieder einen vollständigen Changeling-Körper bilden. Erst nach dem Verschlingen mindestens eines Körpers erhältlich.
 
-                                      Warning! This resets your progress as a changeling, removing your store purchases and absorbed identities!
+    Achtung! Dadurch wird unser Fortschritt als Changeling zurückgesetzt: Gekaufte Fähigkeiten und aufgenommene Identitäten gehen verloren!
 
-changeling-catalog-voice-mindshield-name = Fake Mindshield
-changeling-catalog-voice-mindshield-desc = Modify your neuron's natural waves to copy those produced by NanoTrasen mindshield implants, making you look mindshielded to security members. Can be toggled.
+changeling-catalog-voice-mindshield-name = Vorgetäuschtes Gedankenschild
+changeling-catalog-voice-mindshield-desc = Wir verändern unsere natürlichen Hirnströme so, dass sie die Signale eines NanoTrasen-Gedankenschildimplantats nachahmen. Dadurch hält uns die Sicherheit für geschützt. Lässt sich ein- und ausschalten.
 
-changeling-catalog-night-vision-name = Night Vision
-changeling-catalog-night-vision-desc = You modify your photoreceptors and heighten your senses as to become able to see in complete darkness.
+changeling-catalog-night-vision-name = Nachtsicht
+changeling-catalog-night-vision-desc = Wir verändern unsere Lichtrezeptoren und schärfen unsere Sinne, sodass wir in völliger Dunkelheit sehen können.
 
 changeling-catalog-fleshtomb-name = Fleischgrab
 changeling-catalog-fleshtomb-desc = Bewahrt eine Leiche in einem fleischigen Gefängnis auf und gewinnt langsam ihre DNA. Es ist sehr zerbrechlich und benötigt eine geeignete Atmosphäre, um nicht zu zerfallen.

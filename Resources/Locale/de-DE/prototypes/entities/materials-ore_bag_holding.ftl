@@ -7,7 +7,7 @@ ent-OreBagOfHolding = Nimmervoller Erzbeutel
     .name-noun-genitive = Erzbeutels
 
 ent-BorgOreBagOfHolding = Integrierter nimmervoller Erzbeutel
-    .desc = Ein sehr großer Erzbeutel im Rahmen eines reichen Bergbau-Cyborgs. Zieht Erz in der Nähe magnetisch an, wenn er gehalten wird.
+    .desc = Ein sehr großer Erzbeutel, der in das Chassis eines reichen Bergbau-Cyborgs eingebaut ist. Zieht Erz in der Nähe magnetisch an, wenn du ihn in der Hand hältst.
     .gender = masculine
     .number = singular
     .name-adjective = integriert, nimmervoll

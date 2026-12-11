@@ -75,13 +75,13 @@ ent-EncryptionKeySyndie = Blutroter Funkschlüssel
     .name-noun-genitive = Funkschlüssels
 
 ent-EncryptionKeyBinary = Binärübersetzerschlüssel
-    .desc = Ein Funkschlüssel, der die binären Signale von Siliziumwesen übersetzt.
+    .desc = Ein Funkschlüssel, der den Binärfunk von KI und Robotern übersetzt.
     .gender = masculine
     .number = singular
     .name-genitive = Binärübersetzerschlüssels
 
 ent-EncryptionKeyBinarySyndicate = Binärübersetzerschlüssel
-    .desc = Ein Syndikats-Funkschlüssel, der die binären Signale von Siliziumwesen übersetzt.
+    .desc = Ein Syndikats-Funkschlüssel, der den Binärfunk von KI und Robotern übersetzt.
     .gender = masculine
     .number = singular
     .name-genitive = Binärübersetzerschlüssels

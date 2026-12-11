@@ -62,6 +62,6 @@ id-card-access-group-research = Forschung
 id-card-access-group-security = Sicherheitsdienst
 id-card-access-group-armory = Waffenkammer
 id-card-access-group-service = Stationsservice
-id-card-access-group-silicon = Siliziumwesen
+id-card-access-group-silicon = KI und Cyborgs
 id-card-access-group-all-access = Vollzugriff
 id-card-access-group-general = Allgemein

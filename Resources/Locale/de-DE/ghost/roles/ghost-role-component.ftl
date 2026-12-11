@@ -24,10 +24,7 @@ ghost-role-information-familiar-rules = Du bist [color={role-type-familiar-color
     Du erinnerst dich weder an dein früheres Leben noch an Dinge, die du als Geist erfahren hast.
     Allgemeines Spielwissen behältst du, etwa wie man kocht oder Gegenstände benutzt.
     An den Namen, das Aussehen oder andere Einzelheiten deines vorherigen Charakters darfst du dich [color=red]NICHT[/color] erinnern.
-ghost-role-information-silicon-rules = Du bist ein [color={role-type-silicon-color}][bold]{role-type-silicon-name}[/bold][/color]. Halte dich an deine Gesetze. Ohne bindende Gesetze giltst du als {role-type-free-agent-name}.
-    Du erinnerst dich weder an dein früheres Leben noch an Dinge, die du als Geist erfahren hast.
-    Allgemeines Spielwissen behältst du, etwa wie man kocht oder Gegenstände benutzt.
-    An den Namen, das Aussehen oder andere Einzelheiten deines vorherigen Charakters darfst du dich [color=red]NICHT[/color] erinnern.
+ghost-role-information-silicon-rules = Für dich gelten die Regeln für [color={role-type-silicon-color}][bold]{role-type-silicon-name}[/bold][/color]. Befolge deine Gesetze. Ohne bindende Gesetze gehörst du zur Kategorie {role-type-free-agent-name}.
 
 ghost-role-information-mouse-name = Maus
 ghost-role-information-mouse-description = Eine hungrige und schelmische Maus.

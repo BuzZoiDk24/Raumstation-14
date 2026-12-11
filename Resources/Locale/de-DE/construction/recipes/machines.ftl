@@ -1,3 +1,3 @@
-construction-recipe-light-switch-directional = Lichtschalter (ausgerichtet)
-construction-recipe-signal-switch-directional = Signalschalter (ausgerichtet)
-construction-recipe-signal-button-directional = Signaltaster (ausgerichtet)
+construction-recipe-light-switch-directional = APC-Lichtschalter (einseitig)
+construction-recipe-signal-switch-directional = Signalschalter (einseitig)
+construction-recipe-signal-button-directional = Signaltaster (einseitig)
