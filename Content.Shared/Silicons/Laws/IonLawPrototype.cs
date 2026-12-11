@@ -59,7 +59,7 @@ public sealed partial class DatasetFill : IonLawSelector
     /// The dataset to pick values from.
     /// </summary>
     [DataField]
-    public ProtoId<DatasetPrototype> Dataset { get; set; }
+    public ProtoId<LocalizedDatasetPrototype> Dataset { get; set; }
 }
 
 /// <summary>
@@ -72,7 +72,7 @@ public sealed partial class RandomManifestFill : IonLawSelector
     /// The dataset to use if no crew manifest is found. NOT OPTIONAL!
     /// </summary>
     [DataField]
-    public ProtoId<DatasetPrototype> FallbackDataset { get; set; }
+    public ProtoId<LocalizedDatasetPrototype> FallbackDataset { get; set; }
 }
 
 /// <summary>
