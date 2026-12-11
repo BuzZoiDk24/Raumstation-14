@@ -51,10 +51,9 @@ changeling-catalog-horror-form-desc = Wir verwandeln uns in ein nahezu unaufhalt
 
 changeling-catalog-health-sense-name = Gesundheitssinn [EXPERIMENTELL]
 changeling-catalog-health-sense-desc = Ermöglicht uns, den Gesundheitszustand aller Personen in unserer Nähe wie mit einem medizinischen HUD wahrzunehmen.
-changeling-catalog-rapid-recovery-name = Schnelle Regeneration [EXPERIMENTELL]
-changeling-catalog-rapid-recovery-desc = Verbraucht schnell Chemikalien, um Wunden zu heilen und Substanzen aus unserem Blutkreislauf zu entfernen. Besonders wirksam gegen körperliche Verletzungen, kaum gegen Verbrennungen.
-    Verursacht Zittern und erhöht vorübergehend den erlittenen Schaden. Auch bewusstlos oder gefesselt einsetzbar.
-
+changeling-catalog-rapid-recovery-name = Schnellheilung
+changeling-catalog-rapid-recovery-desc = Verbraucht rasch Chemikalien, um Wunden zu heilen und Reagenzien aus unserem Blutkreislauf zu entfernen. Sehr wirksam gegen körperliche Verletzungen, kaum gegen Verbrennungen.
+    Verursacht Zittern und erhöht vorübergehend den erlittenen Schaden. Auch bei Bewusstlosigkeit oder mit angelegten Handschellen einsetzbar.
 changeling-catalog-adaptive-camouflage-name = Adaptive Tarnung
 changeling-catalog-adaptive-camouflage-desc = Macht uns im Stillstand vollständig und in Bewegung teilweise unsichtbar. Verbraucht fortlaufend Chemikalien.
     Auch bei Bewusstlosigkeit oder mit angelegten Handschellen einsetzbar.

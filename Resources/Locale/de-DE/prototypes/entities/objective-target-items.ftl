@@ -832,7 +832,7 @@ ent-WizardIDCard = Zauberer-ID-Karte
     .gender = feminine
     .desc = Mit dieser Karte erhältst du Zugang zu verschiedenen Bereichen der Station.
 
-ent-CentcomIDCard = ID-Karte des Zentralkommandos
+ent-CentcomIDCard = ID-Karte eines Zentralkommando-Beamten
     .gender = feminine
     .desc = Mit dieser Karte erhältst du Zugang zu verschiedenen Bereichen der Station.
 
