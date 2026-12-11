@@ -40,6 +40,10 @@ public sealed partial class IonLawLocalizationSystem : EntitySystem
         Loc.AddFunction(culture, "ION-OBJECT", _ => GetIonLawValue("ION-OBJECT"));
         Loc.AddFunction(culture, "ION-HARM-PROTECT", _ => GetIonLawValue("ION-HARM-PROTECT"));
         Loc.AddFunction(culture, "ION-VERB", _ => GetIonLawValue("ION-VERB"));
+
+        var german = new GermanIonLawFormatter(_ionLaw.GetOrGenerateValue, Loc);
+        Loc.AddFunction(culture, "ION-DE-LAW", args =>
+            new LocValueString(german.Render((string) args.Args[0].Value!)));
     }
 
     /// <summary>
