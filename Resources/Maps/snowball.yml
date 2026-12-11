@@ -4503,9 +4503,6 @@ entities:
       pos: 99.5,87.5
     - type: DeviceLinkSource
       linkedPorts:
-        7816:
-        - source: DoorStatus
-          sink: DoorBolt
         18011:
         - source: DoorStatus
           sink: InputA
@@ -4521,9 +4518,6 @@ entities:
       pos: 99.5,89.5
     - type: DeviceLinkSource
       linkedPorts:
-        7817:
-        - source: DoorStatus
-          sink: DoorBolt
         18014:
         - source: DoorStatus
           sink: InputA
