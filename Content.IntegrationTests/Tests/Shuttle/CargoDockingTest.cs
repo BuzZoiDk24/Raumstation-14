@@ -4,6 +4,7 @@ using System.Numerics;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.Doors.Systems;
 using Content.Server.GameTicking;
+using Content.Server.Shuttles.Events;
 using Content.Shared.DeviceLinking.Systems;
 using Content.Shared.Doors.Components;
 using Content.Shared.Maps;
@@ -66,6 +67,24 @@ public sealed class CargoDockingTest : GameTest
             var dock = dockDoors[i];
             var inner = innerDoors[i];
             await server.WaitAssertion(() => Assert.That(power.IsPowered(inner), Is.True));
+
+            // Docking opens the outer door before publishing DockEvent. Finishing
+            // the opening animation emits DoorStatus=true again. Both events
+            // must leave the inner door usable, including that repeated signal.
+            await server.WaitAssertion(() =>
+            {
+                Assert.That(doors.TryOpen(dock), Is.True);
+                entMan.EventBus.RaiseLocalEvent(dock, new DockEvent());
+            });
+
+            await pair.RunSeconds(2);
+
+            await server.WaitAssertion(() =>
+            {
+                Assert.That(doors.IsBolted(inner), Is.False,
+                    $"{mapName}: finishing the dock door animation must not re-bolt the inner door.");
+                Assert.That(doors.CanOpen(inner), Is.True);
+            });
 
             // Drive the same source ports as DoorSignalControlSystem and
             // DockingSignalControlSystem. Saved links, wireless delivery,
