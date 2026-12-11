@@ -197,7 +197,8 @@ public sealed partial class IonLawSystem : EntitySystem
                 break;
 
             var newValue = GetSelectorValue(selector);
-            if (newValue is string s && string.IsNullOrWhiteSpace(s))
+            if (newValue is IonLawText text && string.IsNullOrWhiteSpace(text.Text) ||
+                newValue is string s && string.IsNullOrWhiteSpace(s))
             {
                 availableSelectors.Remove(selector);
                 continue;
@@ -256,7 +257,8 @@ public sealed partial class IonLawSystem : EntitySystem
             case DatasetFill datasetFill:
                 if (ProtoMan.TryIndex(datasetFill.Dataset, out var dataset) && dataset.Values.Any())
                 {
-                    return Loc.GetString(_random.Pick(dataset.Values));
+                    var key = _random.Pick(dataset.Values);
+                    return new IonLawText(Loc.GetString(key), key);
                 }
                 _sawmill.Error("Selected DataSet (" + selector + ") was empty or not found");
                 return Loc.GetString("ion-law-error-dataset-empty-or-not-found");
@@ -276,7 +278,8 @@ public sealed partial class IonLawSystem : EntitySystem
                 // Fallback to dataset if no manifest record found or stations are empty
                 if (ProtoMan.TryIndex(randomManifestFill.FallbackDataset, out var fallbackDataset) && fallbackDataset.Values.Any())
                 {
-                    return Loc.GetString(_random.Pick(fallbackDataset.Values));
+                    var fallbackKey = _random.Pick(fallbackDataset.Values);
+                    return new IonLawText(Loc.GetString(fallbackKey), fallbackKey);
                 }
                 _sawmill.Error("Fallback DataSet (" + selector + ") was empty or not found");
                 return Loc.GetString("ion-law-error-fallback-dataset-empty-or-not-found");
@@ -290,4 +293,10 @@ public sealed partial class IonLawSystem : EntitySystem
                 return Loc.GetString("ion-law-error-no-selector-selected");
         }
     }
+}
+
+/// <summary>Retains a chosen word's localization key so grammatical forms use the same random choice.</summary>
+public readonly record struct IonLawText(string Text, string? Key = null)
+{
+    public override string ToString() => Text;
 }
