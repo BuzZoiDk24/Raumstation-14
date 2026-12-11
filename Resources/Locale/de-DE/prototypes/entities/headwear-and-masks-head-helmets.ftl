@@ -68,7 +68,7 @@ ent-ClothingHeadHelmetThunderdome = Thunderdome-Helm
     .name-genitive = Thunderdome-Helms
 
 ent-ClothingHeadHelmetWizardHelm = Zaubererhelm
-    .desc = Ein seltsam aussehender Helm, der ganz sicher einem echten Magieanwender gehört.
+    .desc = Ein seltsam aussehender Helm, der ganz sicher einem echten Magier gehört.
     .gender = masculine
     .number = singular
     .name-genitive = Zaubererhelms

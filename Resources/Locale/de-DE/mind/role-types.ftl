@@ -3,10 +3,10 @@ role-type-solo-antagonist-name = Einzelantagonist
 role-type-team-antagonist-name = Teamantagonist
 role-type-free-agent-name = Unabhängige Rolle
 role-type-familiar-name = Vertrauter
-role-type-silicon-name = Siliziumwesen
-role-type-silicon-antagonist-name = Manipuliertes Siliziumwesen
+role-type-silicon-name = KI und Cyborgs
+role-type-silicon-antagonist-name = KI und Cyborgs (manipuliert)
 
-role-type-update-message = Deine Rolle ist [color = {$color}]{$role}[/color]
+role-type-update-message = Deine Rolle: [color = {$color}]{$role}[/color]
 
 # If you change a color here, you might want to also change it in role_types.yml
 role-type-crew-aligned-color = #eeeeee

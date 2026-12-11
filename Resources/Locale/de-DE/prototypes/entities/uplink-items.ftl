@@ -2326,7 +2326,7 @@ ent-ThrowingKnife = Wurfmesser
     .plural-dative = Wurfmessern
 
 ent-ThrowingKnivesKit = Wurfmesser-Set
-    .desc = Ein Satz aus 8 Syndikats-Wurfmessern, die sich hervorragend im Körper deiner Opfer versenken lassen.
+    .desc = Ein Set mit acht Syndikats-Wurfmessern, die sich hervorragend im Körper deiner Opfer versenken lassen.
     .gender = neuter
     .number = singular
     .name-genitive = Wurfmesser-Sets

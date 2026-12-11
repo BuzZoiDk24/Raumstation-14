@@ -1,2 +1,2 @@
-objective-condition-spider-charge-title-no-target = Detonate the spider clan charge (no target)
-objective-condition-spider-charge-title = Detonate the spider clan charge in {$location}
+objective-condition-spider-charge-title-no-target = Zünde die Sprengladung des Spinnenclans (kein Ziel).
+objective-condition-spider-charge-title = Zünde die Sprengladung des Spinnenclans im Zielbereich {$location}.

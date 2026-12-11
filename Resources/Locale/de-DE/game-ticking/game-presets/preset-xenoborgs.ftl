@@ -1,9 +1,9 @@
 xenoborgs-title = Xenoborgs
 xenoborgs-description = A Xenoborg Mothership was detected near the station. Stop them from turning every sentient being into a xenoborg.
 
-xenoborgs-welcome = You're a xenoborg. Protect and help the mothership core to make more xenoborgs. and eventually turn all carbon-based life form into silicon.
+xenoborgs-welcome = Du bist ein Xenoborg. Beschütze und unterstütze den Mutterschiffkern beim Bau weiterer Xenoborgs. Verwandelt schließlich alle kohlenstoffbasierten Lebensformen in Roboter.
 
-mothership-welcome = You're the mothership core. Guide the xenoborgs so they can bring your materials and sentient brains so you can grow the xenoborg army and turn all carbon-based life form into silicon.
+mothership-welcome = Du bist der Mutterschiffkern. Leite die Xenoborgs an, damit sie dir Materialien und empfindungsfähige Gehirne bringen. So könnt ihr die Xenoborg-Armee vergrößern und schließlich alle kohlenstoffbasierten Lebensformen in Roboter verwandeln.
 
 xenoborg-shuttle-call = We have detected that Xenoborgs have overtaken the station. Dispatching an emergency shuttle to collect remaining personnel.
 
@@ -23,4 +23,3 @@ xenoborg-max-number = The highest number of xenoborgs was: {$count}
 
 xenoborgs-list-start = The starting xenoborg team were:
 xenoborgs-list = - [color=White]{$name}[/color] ([color=gray]{$user}[/color])
-

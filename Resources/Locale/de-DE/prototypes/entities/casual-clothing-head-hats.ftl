@@ -220,7 +220,7 @@ ent-ClothingHeadHatWitch = Hexenhut
     .name-genitive = Hexenhuts
 
 ent-ClothingHeadHatWizardAbyss = Abgrund-Magierhut
-    .desc = Ein seltsamer Hut mit rotem Besatz, der ganz sicher einem mächtigen Magieanwender gehört.
+    .desc = Ein seltsamer Hut mit rotem Besatz, der ganz sicher einem mächtigen Magier gehört.
     .gender = masculine
     .number = singular
     .name-genitive = Abgrund-Magierhuts
@@ -440,7 +440,7 @@ ent-ClothingHeadHatSurgcapPurple = Violette OP-Haube
     .name-noun = OP-Haube
 
 ent-ClothingHeadHatWizardBlue = Blauer Magierhut
-    .desc = Ein seltsam aussehender blauer Hut, der ganz sicher einem mächtigen Magieanwender gehört.
+    .desc = Ein seltsam aussehender blauer Hut, der ganz sicher einem mächtigen Magier gehört.
     .gender = masculine
     .number = singular
     .name-adjective = blau
@@ -448,7 +448,7 @@ ent-ClothingHeadHatWizardBlue = Blauer Magierhut
     .name-noun-genitive = Magierhuts
 
 ent-ClothingHeadHatWizardRed = Roter Magierhut
-    .desc = Ein seltsam aussehender roter Hut, der ganz sicher einem mächtigen Magieanwender gehört.
+    .desc = Ein seltsam aussehender roter Hut, der ganz sicher einem mächtigen Magier gehört.
     .gender = masculine
     .number = singular
     .name-adjective = rot
@@ -456,7 +456,7 @@ ent-ClothingHeadHatWizardRed = Roter Magierhut
     .name-noun-genitive = Magierhuts
 
 ent-ClothingHeadHatWizardViolet = Violetter Magierhut
-    .desc = Ein seltsam aussehender violetter Hut, der ganz sicher einem mächtigen Magieanwender gehört.
+    .desc = Ein seltsam aussehender violetter Hut, der ganz sicher einem mächtigen Magier gehört.
     .gender = masculine
     .number = singular
     .name-adjective = violett

@@ -738,9 +738,9 @@ ion-storm-crew-dataset-36-dative = SICHERHEITSBEAMTEN
 ion-storm-crew-dataset-37 = STATIONSINGENIEURE
 ion-storm-crew-dataset-37-number = plural
 ion-storm-crew-dataset-37-dative = STATIONSINGENIEUREN
-ion-storm-crew-dataset-38 = GEFÄNGNISWÄRTER
+ion-storm-crew-dataset-38 = WACHLEITER
 ion-storm-crew-dataset-38-number = plural
-ion-storm-crew-dataset-38-dative = GEFÄNGNISWÄRTERN
+ion-storm-crew-dataset-38-dative = WACHLEITERN
 
 # IonStormDrinks
 ion-storm-drinks-dataset-1 = SÄMTLICHE CHEMIKALIEN DER MEDIZINABTEILUNG

@@ -3,71 +3,71 @@ roles-antag-changeling-name = Changeling
 roles-antag-changeling-objective = Nutze Gestaltwandlung und Mutationen, um dich unter die Besatzung zu mischen und unbemerkt Besatzungsmitglieder zu verschlingen.
 
 # devour
-changeling-devour-attempt-failed-cannot-devour = We cannot devour this!
-changeling-devour-attempt-failed-already-devoured = We already consumed this body!
-changeling-devour-attempt-failed-devoured-recently = This body is too mangled to devour!
-changeling-devour-attempt-failed-not-dead = This body yet lives! We cannot consume it alive!
-changeling-devour-attempt-failed-rotting = This corpse has only rotted biomass.
-changeling-devour-attempt-failed-protected = This victim's biomass is protected by armor!
-changeling-devour-attempt-failed-no-space = We have exceeded the maximum number of disguises!
+changeling-devour-attempt-failed-cannot-devour = Das können wir nicht verschlingen!
+changeling-devour-attempt-failed-already-devoured = Diesen Körper haben wir bereits verschlungen!
+changeling-devour-attempt-failed-devoured-recently = Dieser Körper ist zu stark verstümmelt, um ihn zu verschlingen!
+changeling-devour-attempt-failed-not-dead = Dieser Körper lebt noch! Wir können ihn nicht lebendig verschlingen!
+changeling-devour-attempt-failed-rotting = Diese Leiche enthält nur noch verrottete Biomasse.
+changeling-devour-attempt-failed-protected = Die Biomasse dieses Opfers ist durch eine Rüstung geschützt!
+changeling-devour-attempt-failed-no-space = Wir können uns keine weiteren Tarnidentitäten merken!
 
-changeling-devour-begin-windup-self = Our uncanny mouth reveals itself with otherworldly hunger.
-changeling-devour-begin-windup-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth reveals itself with otherworldly hunger.
+changeling-devour-begin-windup-self = Unser unheimliches Maul öffnet sich mit übernatürlichem Hunger.
+changeling-devour-begin-windup-others = Das unheimliche Maul von { NAME($user) } öffnet sich mit übernatürlichem Hunger.
 changeling-devour-begin-consume-self = Unser unheimliches Maul gräbt sich tief in sein Opfer.
-changeling-devour-begin-consume-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth digs deep into { POSS-ADJ($user) } victim.
-changeling-devour-consume-complete-self = Our uncanny mouth retreats, biomass consumed.
-changeling-devour-consume-complete-others = { CAPITALIZE(POSS-ADJ($user)) } uncanny mouth retreats.
+changeling-devour-begin-consume-others = Das unheimliche Maul von { NAME($user) } gräbt sich tief in sein Opfer.
+changeling-devour-consume-complete-self = Unser unheimliches Maul zieht sich zurück. Die Biomasse ist verschlungen.
+changeling-devour-consume-complete-others = Das unheimliche Maul von { NAME($user) } zieht sich zurück.
 
-changeling-devour-doafter-windup = [color=red]{ CAPITALIZE(POSS-ADJ($user)) } face is splitting open, preparing to feast![/color]
-changeling-devour-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BE($user) } tearing into the flesh of {$target}![/color]
+changeling-devour-doafter-windup = [color=red]Das Gesicht von { NAME($user) } reißt auf. Gleich beginnt das Festmahl![/color]
+changeling-devour-doafter = [color=red]{ NAME($user) } reißt das Fleisch von { NAME($target) } auf![/color]
 
 # transformation
-changeling-transform-attempt-self = Our bones snap, muscles tear, one flesh becomes another.
-changeling-transform-attempt-others = { CAPITALIZE(POSS-ADJ($user)) } bones snap, muscles tear, body shifts into another.
+changeling-transform-attempt-self = Unsere Knochen brechen, unsere Muskeln reißen. Unser Fleisch nimmt eine andere Gestalt an.
+changeling-transform-attempt-others = Die Knochen von { NAME($user) } brechen, Muskeln reißen. Der Körper nimmt eine andere Gestalt an.
 
-changeling-transform-doafter = [color=red]The surface of { POSS-ADJ($user) } skin is melting, taking another shape.[/color]
+changeling-transform-doafter = [color=red]Die Haut von { NAME($user) } schmilzt und nimmt eine andere Form an.[/color]
 
 # transformation BUI
 changeling-transform-bui-select-entity = {$entity}
-changeling-transform-bui-drop-identity-menu = Drop a devoured identity from your memory.
-changeling-transform-bui-drop-identity-entity = Drop {$entity}
-changeling-transform-bui-drop-identity-entity-popup = We dropped {$entity} from our memory.
-changeling-transform-bui-drop-identity-cannot-drop = We cannot drop our current identity.
+changeling-transform-bui-drop-identity-menu = Vergiss eine durch Verschlingen aufgenommene Identität.
+changeling-transform-bui-drop-identity-entity = {$entity} vergessen
+changeling-transform-bui-drop-identity-entity-popup = Wir haben {$entity} aus unserem Gedächtnis gelöscht.
+changeling-transform-bui-drop-identity-cannot-drop = Wir können unsere derzeitige Identität nicht vergessen.
 
 # voice mimicry
-changeling-voice-mimic-window-title = Voice Mimicry
+changeling-voice-mimic-window-title = Stimmenimitation
 
 # flesh clothing
-changeling-flesh-clothing-removed-popop = {CAPITALIZE(THE($item))} falls apart into fleshy remains!
-changeling-flesh-clothing-examine-wearer = [color=crimson]This item is a camouflaged part of your body. It will disappear if you unequip it![/color]
-changeling-flesh-clothing-alert-name = Flesh Clothing Ability
-changeling-flesh-clothing-alert-desc = Whether clothing transformation is enabled. Click to toggle.
+changeling-flesh-clothing-removed-popop = {CAPITALIZE(THE($item))} zerfällt in fleischige Überreste!
+changeling-flesh-clothing-examine-wearer = [color=crimson]Dieser Gegenstand ist ein getarnter Teil unseres Körpers. Er verschwindet, wenn wir ihn ablegen![/color]
+changeling-flesh-clothing-alert-name = Fleischkleidung
+changeling-flesh-clothing-alert-desc = Zeigt an, ob die Verwandlung der Kleidung aktiv ist. Zum Umschalten anklicken.
 
 # biodegrade
-changeling-biodegrade-used-popup = {CAPITALIZE(THE($user))} vomits acid over {POSS-ADJ($user)} {$restraint}!
-changeling-biodegrade-used-popup-self = We vomit acid over our {$restraint}!
+changeling-biodegrade-used-popup = { NAME($user) } erbricht Säure auf { DE-ARTICLE($restraint, "accusative") } { DE-NAME($restraint, "accusative") }!
+changeling-biodegrade-used-popup-self = Wir erbrechen Säure auf { DE-ARTICLE($restraint, "accusative") } { DE-NAME($restraint, "accusative") }!
 
 # last resort
-changeling-takeover-not-dead = This body yet lives! We cannot infest it alive.
-changeling-takeover-is-changeling = This body rejects our attempts to take over!
-changeling-takeover-start-others = {CAPITALIZE(THE($user))} begins to crawl inside the corpse!
-changeling-takeover-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BE($user) } crawling inside of {$target}![/color]
+changeling-takeover-not-dead = Dieser Körper lebt noch! Wir können ihn nicht lebendig übernehmen.
+changeling-takeover-is-changeling = Dieser Körper wehrt unseren Übernahmeversuch ab!
+changeling-takeover-start-others = { NAME($user) } beginnt, in die Leiche hineinzukriechen!
+changeling-takeover-doafter = [color=red]{ NAME($user) } kriecht in den Körper von { NAME($target) }![/color]
 
 # stings
-changeling-sting-success = We silently sting {THE($target)}!
+changeling-sting-success = Wir stechen { DE-ARTICLE($target, "accusative") } { DE-NAME($target, "accusative") } unbemerkt!
 
 # mindshield
-changeling-fake-mindshield-enabled = We emit fake mindshield waves.
-changeling-fake-mindshield-disabled = We stop emitting fake mindshield waves.
+changeling-fake-mindshield-enabled = Wir senden vorgetäuschte Gedankenschildsignale aus.
+changeling-fake-mindshield-disabled = Wir senden keine vorgetäuschten Gedankenschildsignale mehr aus.
 
 # chemicals
-changeling-not-enough-chemicals = We don't have enough Chemicals.
+changeling-not-enough-chemicals = Wir haben nicht genug Chemikalien.
 
 # other
-changeling-action-fail-generic = We cannot do this right now.
-changeling-paused-map-name = Changeling identity storage map
-changeling-cocoon-success = We encase {THE($target)} in a fleshy tomb.
-changeling-cocoon-doafter = [color=red]{ CAPITALIZE(SUBJECT($user)) } { CONJUGATE-BE($user) } covering { THE($target) } in a fleshy mass![/color]
+changeling-action-fail-generic = Das können wir gerade nicht tun.
+changeling-paused-map-name = Speicherbereich für Changeling-Identitäten
+changeling-cocoon-success = Wir schließen { DE-ARTICLE($target, "accusative") } { DE-NAME($target, "accusative") } in ein Fleischgrab ein.
+changeling-cocoon-doafter = [color=red]{ NAME($user) } umhüllt { DE-ARTICLE($target, "accusative") } { DE-NAME($target, "accusative") } mit einer fleischigen Masse![/color]
 
 changeling-sting-hemotoxin = Du spürst einen stechenden Schmerz in der Brust!
 

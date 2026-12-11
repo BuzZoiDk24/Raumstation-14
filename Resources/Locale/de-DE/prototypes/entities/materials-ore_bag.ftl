@@ -5,7 +5,7 @@ ent-OreBag = Erzbeutel
     .name-genitive = Erzbeutels
 
 ent-BorgOreBag = Integrierter Erzbeutel
-    .desc = Ein großer Erzbeutel im Rahmen eines Bergbau-Cyborgs. Zieht Erz in der Nähe magnetisch an, wenn er gehalten wird.
+    .desc = Ein großer Erzbeutel, der in das Chassis eines Bergbau-Cyborgs eingebaut ist. Zieht Erz in der Nähe magnetisch an, wenn du ihn in der Hand hältst.
     .gender = masculine
     .number = singular
     .name-adjective = integriert
