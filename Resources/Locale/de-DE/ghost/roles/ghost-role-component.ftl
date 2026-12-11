@@ -188,8 +188,7 @@ ghost-role-information-cburn-agent-name = CBURN-Agent
 ghost-role-information-cburn-agent-description = Ein hochqualifizierter CentComm-Agent, der mit verschiedenen Bedrohungen umgehen kann.
 
 ghost-role-information-centcom-official-name = CentComm-Beamter
-ghost-role-information-centcom-official-description = Übernimm Aufgaben im Auftrag von CentComm. Inspiziere beispielsweise die Station, verfasse Leistungsbeurteilungen der Abteilungsleiter und bediene das Faxgerät.
-
+ghost-role-information-centcom-official-description = Ein Mitglied des Zentralkommandos, das direkt der NanoTrasen-Konzernleitung untersteht. Übernimm offizielle Verwaltungsaufgaben: Inspiziere die Station, beurteile die Arbeitsleistung oder überwache die Kommunikation.
 ghost-role-information-nukeop-rules = Du bist ein [color={role-type-team-antagonist-color}][bold]{role-type-team-antagonist-name}[/bold][/color] und bildest mit allen anderen Nuklearagenten ein Team. Verdeckte Syndikatsagenten helfen dir nicht unbedingt.
 
 ghost-role-information-loneop-name = Einzelner Nuklearagent

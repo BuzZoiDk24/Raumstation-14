@@ -1,4 +1,4 @@
-﻿job-supervisors-centcom = dem Zentralkommando
+job-supervisors-centcom = dem Zentralkommando
 job-supervisors-captain = der Stationsleitung
 job-supervisors-hop = der Leitung des Personals
 job-supervisors-hos = der Leitung des Sicherheitsdienstes
@@ -14,3 +14,5 @@ job-supervisors-science = den Fachkräften der Forschung und der Forschungsleitu
 job-supervisors-hire = der Person, die dich eingestellt hat
 job-supervisors-everyone = absolut jedem
 job-supervisors-nobody = niemandem
+
+job-supervisors-nanotrasen = der NanoTrasen-Konzernleitung
