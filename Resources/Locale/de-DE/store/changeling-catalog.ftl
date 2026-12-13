@@ -47,7 +47,9 @@ changeling-catalog-hemotoxin-sting-name = Hemotoxinstich
 changeling-catalog-hemotoxin-sting-desc = Schädigt die Blutzellen des Ziels massiv. Leicht zu bemerken, aber ohne Behandlung lebensgefährlich. Kann auch gegen uns selbst eingesetzt werden.
 
 changeling-catalog-horror-form-name = Schreckensform
-changeling-catalog-horror-form-desc = Wir verwandeln uns in ein nahezu unaufhaltsames Ungetüm. Unsere DNA-Punkte bestimmen die Dauer dieser Form. Durch schnelles Verschlingen weiterer Körper können wir sie verlängern, auch wenn wir keine zusätzlichen Identitäten speichern können. Wenn die Zeit abläuft, werden wir zurückverwandelt und betäubt. Für den Kauf müssen wir 3 Körper verschlungen haben.
+changeling-catalog-horror-form-desc = Fügt unserem Verwandlungsmenü ein nahezu unaufhaltsames Ungetüm hinzu. In dieser Gestalt verbrauchen wir fortlaufend DNA-Punkte. Gehen sie aus, werden wir zurückverwandelt und betäubt. Verwandeln wir uns vorher freiwillig zurück, vermeiden wir die Betäubung.
+    Für den Kauf müssen wir 3 Körper verschlungen haben.
+    Nur einsetzbar, solange wir leben und nicht gefesselt sind.
 
 changeling-catalog-health-sense-name = Gesundheitssinn [EXPERIMENTELL]
 changeling-catalog-health-sense-desc = Ermöglicht uns, den Gesundheitszustand aller Personen in unserer Nähe wie mit einem medizinischen HUD wahrzunehmen.
@@ -57,3 +59,16 @@ changeling-catalog-rapid-recovery-desc = Verbraucht rasch Chemikalien, um Wunden
 changeling-catalog-adaptive-camouflage-name = Adaptive Tarnung
 changeling-catalog-adaptive-camouflage-desc = Macht uns im Stillstand vollständig und in Bewegung teilweise unsichtbar. Verbraucht fortlaufend Chemikalien.
     Auch bei Bewusstlosigkeit oder mit angelegten Handschellen einsetzbar.
+
+changeling-catalog-voice-mimic-tier-2-name = Stimmenimitation+
+changeling-catalog-voice-mimic-tier-2-desc = Verändert unser Gesicht unauffällig, sodass andere uns für die Person halten, deren Stimme wir nachahmen.
+
+changeling-catalog-rapid-recovery-tier-2-name = Schnellheilung+
+changeling-catalog-rapid-recovery-tier-2-desc = Erhöht die Heilwirkung der Schnellheilung.
+changeling-catalog-rapid-recovery-tier-3-name = Schnellheilung++
+changeling-catalog-rapid-recovery-tier-3-desc = Macht die Schnellheilung lautlos. Auch beim Untersuchen sind keine Anzeichen mehr erkennbar.
+
+changeling-catalog-adaptive-camouflage-tier-2-name = Adaptive Tarnung+
+changeling-catalog-adaptive-camouflage-tier-2-desc = Senkt den Chemikalienverbrauch für die Unsichtbarkeit deutlich.
+changeling-catalog-adaptive-camouflage-tier-3-name = Adaptive Tarnung++
+changeling-catalog-adaptive-camouflage-tier-3-desc = Erlaubt etwas mehr Bewegung, bevor unsere Tarnung auffliegt.

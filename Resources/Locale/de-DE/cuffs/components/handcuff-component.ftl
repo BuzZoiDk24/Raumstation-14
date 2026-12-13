@@ -18,3 +18,5 @@ handcuff-component-cuff-interrupt-self-message = Du wurdest bei dem Versuch unte
 handcuff-component-cuff-interrupt-buckled-message = Gefesselt kannst du dich nicht anschnallen!
 handcuff-component-cuff-interrupt-unbuckled-message = Gefesselt kannst du dich nicht abschnallen!
 handcuff-component-cannot-drop-cuffs = Du kannst {$target} die Fesseln nicht anlegen.
+
+handcuff-component-cuffs-broke = Die Fesseln sind gerissen!

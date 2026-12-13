@@ -15,7 +15,10 @@ changeling-devour-begin-windup-self = Unser unheimliches Maul öffnet sich mit �
 changeling-devour-begin-windup-others = Das unheimliche Maul von { DE-NAME($user, "nominative", "weak") } öffnet sich mit übernatürlichem Hunger.
 changeling-devour-begin-consume-self = Unser unheimliches Maul gräbt sich tief in sein Opfer.
 changeling-devour-begin-consume-others = Das unheimliche Maul von { DE-NAME($user, "nominative", "weak") } gräbt sich tief in sein Opfer.
-changeling-devour-consume-complete-self = Unser unheimliches Maul zieht sich zurück. Die Biomasse ist verschlungen.
+changeling-devour-consume-complete-self = { $slotsLeft ->
+    [1] Biomasse verschlungen. Wir müssen gespeicherte Identitäten vergessen, bevor wir weitere aufnehmen können.
+   *[other] Unser unheimliches Maul zieht sich zurück. Die Biomasse ist verschlungen.
+    }
 changeling-devour-consume-complete-others = Das unheimliche Maul von { DE-NAME($user, "nominative", "weak") } zieht sich zurück.
 
 changeling-devour-doafter-windup = [color=red]Das Gesicht von { DE-NAME($user, "nominative", "weak") } reißt auf. Gleich beginnt das Festmahl![/color]

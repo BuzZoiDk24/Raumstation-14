@@ -1,84 +1,99 @@
 <Document>
-  # Space Ninja
-  
+  # Weltraumninja
+
   <Box>
-    [color=#999999][italic]"Spider of the night, silent is my bite."[/italic][/color]
+    [color=#999999][italic]„Spinne der Nacht, lautlos ist mein Biss.“[/italic][/color]
   </Box>
 
-  You are an elite mercenary that [color=#66FF00]The Spider Clan[/color] has sent to wreak all kinds of havoc on the station. You are equipped to keep it silent-but-deadly.
+  Du bist ein Elitesöldner des [color=#66FF00]Spinnenclans[/color] und wurdest geschickt, um auf der Station Unruhe zu stiften. Deine Ausrüstung hilft dir, dabei unbemerkt zu bleiben.
 
-  Whether you get bloody or stay out of trouble, your discipline has taught you that [italic]your objectives must be at least attempted[/italic]. For honor!
+  Ob du Gewalt anwendest oder Schwierigkeiten aus dem Weg gehst: Deine Disziplin verlangt, dass du [italic]zumindest versuchst, deine Ziele zu erfüllen[/italic]. Für die Ehre!
 
-  ## Standard Equipment
-  You begin implanted with a [color=cyan]death acidifier[/color], so if you are captured or KIA all your precious equipment is kept out of enemy hands.
+  ## Grundausrüstung
 
-  Your bag is full of [bold]tools[/bold] and a [bold]survival box[/bold]. You also carry a [color=cyan]jetpack[/color] and a [color=cyan]pinpointer[/color] that will lead you to the station.
+  Du beginnst mit einem [color=cyan]Säureimplantat[/color]. Damit kannst du verhindern, dass deine wertvolle Ausrüstung in feindliche Hände fällt.
+
+  In deiner Tasche befinden sich [bold]Werkzeuge[/bold] und eine [bold]Überlebensbox[/bold]. Außerdem hast du ein [color=cyan]Jetpack[/color] und einen [color=cyan]Peilsender[/color], der dich zur Station führt.
 
   <Box>
     <GuideEntityEmbed Entity="JetpackBlack"/>
     <GuideEntityEmbed Entity="PinpointerStation"/>
   </Box>
-  
-  ## Your Suit
-  
-  <Box>
-    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="your visor"/>
-    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="your suit"/>
-    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="your boots"/>
-  </Box>
 
-  Your single most important item is [color=cyan]your suit[/color], without it none of your abilities would work.
-  Your suit requires power to function, which is supplied by its [bold]internal battery[/bold]. It can be replaced, and [italic]high capacity batteries[/italic] mean a [italic]highly effective ninja[/italic].
-
-  [bold]You can recharge your internal battery directly[/bold] by using [color=cyan]your gloves[/color]. You can see the current charge by examining the suit or checking the nifty battery alert on your screen.
-
-  Your outfit also includes [color=cyan]special boots[/color] that keep you agile, upright and grounded without using energy. You've also got flash protection thanks to your [color=cyan]visor[/color].
-
-  ## Ninja Gloves
+  ## Dein Anzug
 
   <Box>
-    <GuideEntityEmbed Entity="ClothingHandsGlovesSpaceNinja" Caption="your gloves"/>
+    <GuideEntityEmbed Entity="ClothingEyesVisorNinja" Caption="Dein Visier"/>
+    <GuideEntityEmbed Entity="ClothingOuterSuitSpaceNinja" Caption="Dein Anzug"/>
+    <GuideEntityEmbed Entity="ClothingShoesSpaceNinja" Caption="Deine Stiefel"/>
   </Box>
 
-  [color=#66FF00]These bad boys are your bread and butter.[/color] They are made from [bold]insulated nanomachines[/bold] to allow you to gracefully break into restricted areas without leaving behind fingerprints.
+  Dein wichtigster Gegenstand ist dein [color=cyan]Anzug[/color]. Ohne ihn funktionieren deine Fähigkeiten nicht.
+  Er benötigt Strom aus einer [bold]internen Batterie[/bold]. Diese lässt sich austauschen. Eine [italic]Batterie mit hoher Kapazität[/italic] macht dich entsprechend ausdauernder.
 
-  You have an action to toggle gloves. When the gloves are turned on, they allow you to use [bold]special abilities[/bold], which are triggered by interacting with things with an empty hand and with combat mode disabled.
+  Mit deinen [color=cyan]Handschuhen[/color] kannst du die interne Batterie [bold]direkt aufladen[/bold]. Den Ladestand siehst du beim Untersuchen des Anzugs oder über die Batterieanzeige.
 
-  Your glove abilities include:
-  - Emagging doors and airlocks.
-  - Draining power from [bold]transformers[/bold] such as APCs, substations, or SMESes (higher voltage transformers drain more efficiently).
-  - Applying an electrical shock to a mob, stunning and slightly damaging them.
-  - Tampering with [bold]station equipment[/bold] to complete [color=#66FF00]objectives[/color].
+  Deine [color=cyan]Spezialstiefel[/color] sorgen ohne Energieverbrauch für Beweglichkeit und festen Halt. Dein [color=cyan]Visier[/color] schützt dich außerdem vor Blitzlicht.
 
-  ## Energy Katana
+  ## Ninja-Handschuhe
+
+  <Box>
+    <GuideEntityEmbed Entity="ClothingHandsGlovesSpaceNinja" Caption="Deine Handschuhe"/>
+  </Box>
+
+  [color=#66FF00]Diese Handschuhe sind dein wichtigstes Werkzeug.[/color] Sie bestehen aus [bold]isolierten Nanomaschinen[/bold] und ermöglichen dir, in gesperrte Bereiche einzudringen, ohne Fingerabdrücke zu hinterlassen.
+
+  Über eine Aktion kannst du die Handschuhe ein- und ausschalten. Sind sie eingeschaltet, aktivierst du ihre [bold]Spezialfähigkeiten[/bold], indem du mit leerer Hand und ausgeschaltetem Kampfmodus mit einem Ziel interagierst.
+
+  Die Handschuhe können:
+  - Türen und Luftschleusen wie ein Emag manipulieren.
+  - Strom aus [bold]Stromversorgungseinrichtungen[/bold] wie APCs, Unterstationen und SMES-Speichern abziehen. Anlagen mit höherer Spannung lassen sich effizienter anzapfen.
+  - Einem Lebewesen einen Stromschlag versetzen, der es betäubt und leicht verletzt.
+  - [bold]Stationsgeräte[/bold] manipulieren, um deine [color=#66FF00]Ziele[/color] zu erfüllen.
+
+  ## Energiekatana
 
   <Box>
     <GuideEntityEmbed Entity="EnergyKatana"/>
   </Box>
 
-  [bold]You have sworn yourself to the sword and refuse to use firearms.[/bold] Luckily, you've got a pretty cool sword.
+  [bold]Du hast dich dem Schwert verschrieben und benutzt keine Schusswaffen.[/bold] Dafür besitzt du ein ziemlich gutes Schwert.
 
-  Your [color=cyan]energy katana[/color] hurts plenty and can be [bold]recalled at will[/bold] at the cost of suit power. The farther away it is from you, the more energy required to recall it.
+  Dein [color=cyan]Energiekatana[/color] verursacht erheblichen Schaden. Du kannst es gegen Anzugenergie [bold]zu dir zurückrufen[/bold]. Je weiter es entfernt ist, desto mehr Energie kostet das.
 
-  While in hand you may also [color=cyan]teleport[/color] to anywhere that you can see, [bold]including through windows[/bold]. The charges required to do this regenerate slowly, so keep a charge or two spare in case you need a quick getaway.
+  Wenn du es in der Hand hältst, kannst du dich außerdem an einen sichtbaren Ort [color=cyan]teleportieren[/color], [bold]auch durch Fenster hindurch[/bold]. Die dafür benötigten Ladungen regenerieren sich langsam. Behalte möglichst eine oder zwei für eine schnelle Flucht zurück.
 
-  ## Spider Clan Charge
-  
+  ## Erzeugbare Waffen und Fesseln
+
+  <Box>
+    <GuideEntityEmbed Entity="ThrowingStar"/>
+    <GuideEntityEmbed Entity="Nanostraps"/>
+  </Box>
+
+  Mit Anzugenergie kannst du vorübergehend Waffen und Fesseln erzeugen.
+
+  Der [color=cyan]Wurfstern[/color] eignet sich für Angriffe aus der Entfernung. [bold]Mehrere Treffer können ein Ziel betäuben[/bold]. Er ist besonders nützlich, wenn der Stromschlag deiner Handschuhe gerade abklingt. Nach 30 Sekunden verschwindet er.
+
+  Mit [color=cyan]Nanofesseln[/color] kannst du ein Ziel schnell fesseln, besonders wenn es bereits [bold]betäubt[/bold] ist. Sie schränken auch seine Sprache und hörbaren Emotes ein. Die Fesseln sind jedoch zerbrechlich: Erleidet das Ziel genug Schaden oder beginnst du, es mit deinem Schwert hinzurichten, [bold]reißen die Nanofesseln[/bold]. Nach 60 Sekunden verschwinden sie ohnehin.
+
+  ## Sprengladung des Spinnenclans
+
   <Box>
     <GuideEntityEmbed Entity="SpiderCharge"/>
   </Box>
-  
-  This is a [color=cyan]modified C-4 explosive[/color] which can be found in your pocket. Creates a large explosion but [bold]must be armed in your target area[/bold] as it is one of your objectives.
 
-  It can't be activated manually, so simply plant it on a wall near your assigned target. Choose wisely, it can't be unstuck once planted.
+  In deiner Tasche findest du eine [color=cyan]modifizierte C-4-Sprengladung[/color]. Sie verursacht eine große Explosion, muss für dein Ziel aber [bold]im zugewiesenen Bereich angebracht werden[/bold].
 
-  ## Objectives
+  Du kannst sie nicht manuell aktivieren. Befestige sie an einer Wand im Zielbereich. Wähle den Platz sorgfältig: Einmal angebracht, lässt sie sich nicht mehr abnehmen.
 
-  - Download \[9-13\] research nodes: Use your gloves on an R&D server with a number of unlocked technologies. You may have to unlock technologies yourself if there aren't enough to steal already.
-  - Doorjack \[15-40\] doors on the station: Use your gloves to emag a number of doors.
-  - Detonate the spider clan charge: Plant your spider clan charge at the specified location and watch it go boom!
-  - Call in a [textlink="threat" link="MinorAntagonists"]: Use your gloves on a communications console.
-  - Set everyone to wanted: Use your gloves on a criminal records console.
-  - Survive: Don't die.
+  ## Ziele
+
+  - Lade \[9–13\] Forschungsknoten herunter: Benutze deine Handschuhe an einem Forschungsserver mit freigeschalteten Technologien. Falls noch nicht genug erforscht wurde, musst du möglicherweise selbst nachhelfen.
+  - Manipuliere \[15–40\] Türen auf der Station: Benutze deine Handschuhe, um die Türen wie mit einem Emag zu manipulieren.
+  - Zünde die Sprengladung des Spinnenclans: Bringe sie am vorgegebenen Ort an.
+  - Rufe eine [textlink="Bedrohung" link="MinorAntagonists"] herbei: Benutze deine Handschuhe an einer Kommunikationskonsole.
+  - Setze alle zur Fahndung aus: Benutze deine Handschuhe an einer Konsole für Strafregister.
+  - Verursache höchstens drei dauerhafte Todesfälle. Wird eines deiner Opfer wiederbelebt, zählt es nicht mehr zu diesem Limit. Überschreitest du das Limit, stirbst du am Rundenende.
+  - Überlebe: Stirb nicht.
 
 </Document>
