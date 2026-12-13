@@ -19,3 +19,5 @@ cmd-hint-mapping-id = [MapID]
 cmd-mapping-hint-grid = [Grid]
 cmd-hint-mapping-path = [Path]
 cmd-mapping-exists = Map {$mapId} already exists.
+
+cmd-mapping-tools = Gib `mappingclientsidesetup` ein, um die grundlegenden Mapping-Werkzeuge einzurichten.

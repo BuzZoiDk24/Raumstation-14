@@ -86,3 +86,27 @@ ent-ActionChangelingFleshtomb = Fleischgrab
     .desc = Wir bewahren einen Körper in einem zerbrechlichen Kokon aus Fleisch auf, der ihm langsam Lebenskraft entzieht und DNA gewinnt.
         Benötigt 35 Chemikalien.
     .gender = neuter
+
+ent-ActionChangelingVoiceMimicII = Stimmenimitation+
+    .desc = Wir verändern unsere Stimme und erkennbare Identität, um eine andere Person nachzuahmen.
+    .gender = feminine
+
+ent-ActionChangelingRapidRecoveryII = Schnellheilung+
+    .desc = Heilt unsere Verletzungen stärker und entfernt mehr Chemikalien aus unserem Blutkreislauf. Das ist schmerzhaft und schwächt uns.
+        Benötigt 10 Chemikalien.
+    .gender = feminine
+
+ent-ActionChangelingRapidRecoveryIII = Schnellheilung++
+    .desc = Heilt unsere Verletzungen stärker und entfernt mehr Chemikalien aus unserem Blutkreislauf. Wir bleiben dabei lautlos und zittern nicht; beim Untersuchen ist die Heilung nicht erkennbar. Sie macht uns vorübergehend anfälliger für Schaden.
+        Benötigt 10 Chemikalien.
+    .gender = feminine
+
+ent-ActionChangelingAdaptiveCamouflageII = Adaptive Tarnung+
+    .desc = Passt unsere Hautfarbe an die Umgebung an und macht uns unsichtbar.
+        Verbraucht 1 Chemikalie pro Sekunde.
+    .gender = feminine
+
+ent-ActionChangelingAdaptiveCamouflageIII = Adaptive Tarnung++
+    .desc = Passt unsere Hautfarbe an die Umgebung an und macht uns unsichtbar. Erlaubt etwas mehr Bewegung, bevor unsere Tarnung auffliegt.
+        Verbraucht 1 Chemikalie pro Sekunde.
+    .gender = feminine
