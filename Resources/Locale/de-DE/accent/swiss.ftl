@@ -244,7 +244,7 @@ accent-swiss-german-61 = das isch fein
     .source = Das ist lecker|Das schmeckt gut
     .scope = whole
 
-accent-swiss-german-62 = das choschtet es halbs Vermöge
+accent-swiss-german-62 = das isch z tüür
     .source = Das ist zu teuer
     .scope = whole
 
@@ -359,3 +359,63 @@ accent-swiss-german-89 = d Tür isch zue
 accent-swiss-german-90 = was isch passiert
     .source = Was ist passiert
     .scope = whole
+
+accent-swiss-german-91 = kei Zugang
+    .source = keinen Zugang
+    .scope = words
+
+accent-swiss-german-92 = bi eus isch de Strom usgfalle
+    .source = Bei uns ist der Strom ausgefallen
+    .scope = whole
+
+accent-swiss-german-93 = ich bruuche sofort en Arzt i de Technik
+    .source = Ich brauche sofort einen Arzt in der Technik
+    .scope = whole
+
+accent-swiss-german-94 = d Tür isch offe
+    .source = Die Tür ist offen
+    .scope = words
+
+accent-swiss-german-95 = d Tür isch abgschlosse
+    .source = Die Tür ist abgeschlossen|Die Tür ist verriegelt
+    .scope = words
+
+accent-swiss-german-96 = de Strom isch weg
+    .source = Der Strom ist weg
+    .scope = words
+
+accent-swiss-german-97 = de Strom isch wieder da
+    .source = Der Strom ist wieder da
+    .scope = words
+
+accent-swiss-german-98 = de Generator isch kaputt
+    .source = Der Generator ist kaputt
+    .scope = words
+
+accent-swiss-german-99 = ich bruuche Verstärkig
+    .source = Ich brauche Verstärkung
+    .scope = words
+
+accent-swiss-german-100 = öper isch verletzt
+    .source = Jemand ist verletzt
+    .scope = words
+
+accent-swiss-german-101 = mir chömed
+    .source = wir kommen
+    .scope = words
+
+accent-swiss-german-102 = mir händ
+    .source = wir haben
+    .scope = words
+
+accent-swiss-german-103 = ich bi
+    .source = ich bin
+    .scope = words
+
+accent-swiss-german-104 = ich chum
+    .source = ich komme
+    .scope = words
+
+accent-swiss-german-105 = ich bruuche
+    .source = ich brauche
+    .scope = words

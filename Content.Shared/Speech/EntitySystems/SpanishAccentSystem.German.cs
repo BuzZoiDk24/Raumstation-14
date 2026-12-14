@@ -9,7 +9,8 @@ public sealed partial class SpanishAccentSystem
 {
     private const int GermanRuleCount = 54;
     private (Regex Pattern, string[] Variants)[]? _germanSpanishRules;
-    private static readonly Regex GermanWordStartingS = new(@"(?<![\w’'])s(?!ch|h)[cptkbfglmnrvwz]\p{L}*(?![\w’'])",
+    // Limit the sound change to common words so station terms and names stay recognizable.
+    private static readonly Regex GermanAccentableSWord = new(@"(?<![\w’'])(?:stress|stressig|stark|stärker|still|spät|später)(?![\w’'])",
         RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
 
     private string AccentuateGerman(string message, IRobustRandom random)
@@ -56,9 +57,9 @@ public sealed partial class SpanishAccentSystem
             }
         }
 
-        foreach (Match match in GermanWordStartingS.Matches(masked).Cast<Match>().Reverse())
+        foreach (Match match in GermanAccentableSWord.Matches(masked).Cast<Match>().Reverse())
         {
-            // Preserve all-uppercase identifiers such as STOP, SMES and station codes.
+            // Keep all-uppercase emphasis and identifiers as written.
             if (!match.Value.Any(char.IsLower))
                 continue;
             var word = string.Concat("e", match.Value.Substring(0, 1).ToLowerInvariant(),

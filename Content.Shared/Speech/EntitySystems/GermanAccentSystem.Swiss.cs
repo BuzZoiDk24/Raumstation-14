@@ -7,7 +7,7 @@ namespace Content.Shared.Speech.EntitySystems;
 
 public sealed partial class GermanAccentSystem
 {
-    private const int GermanRuleCount = 90;
+    private const int GermanRuleCount = 105;
     private (Regex Pattern, string[] Variants)[]? _swissGermanRules;
     private string AccentuateSwissGerman(string message, IRobustRandom random)
     {

@@ -19,6 +19,11 @@ public sealed partial class SpanishAccentSystem : RelayAccentSystem<SpanishAccen
     // FOR WORDS IN ALL UPPERCASE (ONLY ONE "S" IS ALLOWED, ASSUMING IT'S NOT AN ACRONYM)
     private static readonly Regex RegexUpper = new(@"(?<!\w)(SH*[BCDFGJKLMNPQRTVWXZ])");
 
+    // Keep decimal points and common abbreviations inside the sentence.
+    private static readonly Regex GermanSentenceBoundary = new(
+        @"(?<=[!?‽])(?![.!?‽])|(?<=\.)(?<!\b(?:Dr|Hr|Fr|Nr|ca|bzw|inkl)\.)(?=\s|$|[""“»])",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
     public override string Accentuate(string message, Entity<SpanishAccentComponent>? ent = null)
     {
         if (string.IsNullOrWhiteSpace(message))
@@ -29,7 +34,7 @@ public sealed partial class SpanishAccentSystem : RelayAccentSystem<SpanishAccen
             var random = ent.HasValue
                 ? SharedRandomExtensions.PredictedRandom(_timing, GetNetEntity(ent.Value))
                 : _random;
-            return ReplacePunctuation(AccentuateGerman(message, random));
+            return ReplacePunctuation(AccentuateGerman(message, random), german: true);
         }
 
         // Insert E before every S that is followed by a consonant that makes a distinct sound
@@ -49,9 +54,9 @@ public sealed partial class SpanishAccentSystem : RelayAccentSystem<SpanishAccen
         return message;
     }
 
-    private string ReplacePunctuation(string message)
+    private static string ReplacePunctuation(string message, bool german = false)
     {
-        var sentences = AccentSystem.SentenceRegex.Split(message);
+        var sentences = (german ? GermanSentenceBoundary : AccentSystem.SentenceRegex).Split(message);
         var msg = new StringBuilder();
         foreach (var s in sentences)
         {
@@ -72,15 +77,14 @@ public sealed partial class SpanishAccentSystem : RelayAccentSystem<SpanishAccen
             else
             {
                 var start = s.Length - s.TrimStart().Length;
-                if (Loc.DefaultCulture?.TwoLetterISOLanguageName == "de")
+                if (german)
                 {
                     // Put opening Spanish punctuation inside surrounding quotation marks.
                     while (start < s.Length && (char.IsWhiteSpace(s[start]) || "\"„“«»".Contains(s[start])))
                         start++;
                 }
                 // Whole-message translations can already contain Spanish punctuation.
-                if (Loc.DefaultCulture?.TwoLetterISOLanguageName == "de"
-                    && s.Substring(start).StartsWith(toInsert.ToString(), StringComparison.Ordinal))
+                if (german && s.Substring(start).StartsWith(toInsert.ToString(), StringComparison.Ordinal))
                     msg.Append(s);
                 else
                     msg.Append(s.Insert(start, toInsert.ToString()));

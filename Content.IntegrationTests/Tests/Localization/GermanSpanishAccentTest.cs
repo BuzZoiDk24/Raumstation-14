@@ -17,8 +17,12 @@ public sealed class GermanSpanishAccentTest : GameTest
     [TestCase("Bitte!", "¡Bitte!")]
     [TestCase("Bitte?", "¿Cómo?|¿Perdón?")]
     [TestCase("Wie geht es dir?", "¿Wie geht es dir?")]
-    [TestCase("Die Station hat Stress.", "Die Estation hat Estress.")]
-    [TestCase("Der Scanner ist kaputt.", "Der Escanner ist kaputt.")]
+    [TestCase("Die Station hat Stress.", "Die Station hat Estress.")]
+    [TestCase("Der Scanner ist kaputt.", "Der Scanner ist kaputt.")]
+    [TestCase("Spes prüft den Sprinkler.", "Spes prüft den Sprinkler.")]
+    [TestCase("Bleib bei Dr. Müller!", "¡Bleib bei Dr. Müller!")]
+    [TestCase("Der Druck ist 98.5 kPa!", "¡Der Druck ist 98.5 kPa!")]
+    [TestCase("Der Druck fällt. Bleib bei Dr. Müller!", "Der Druck fällt. ¡Bleib bei Dr. Müller!")]
     [TestCase("mein kollege", "Mi compañero")]
     [TestCase("Meine Kollegin kommt.", "Mi compañera kommt.")]
     [TestCase("Meine Kolleginnen kommen.", "Mis compañeras kommen.")]
@@ -106,11 +110,11 @@ public sealed class GermanSpanishAccentTest : GameTest
     public async Task CultureSwitchKeepsTheCorrectSoundRules()
     {
         await WithCulture("de-DE", system =>
-            Assert.That(system.Accentuate("Die Station."), Is.EqualTo("Die Estation.")));
+            Assert.That(system.Accentuate("Die Station."), Is.EqualTo("Die Station.")));
         await WithCulture("en-US", system =>
             Assert.That(system.Accentuate("Station!"), Is.EqualTo("¡Estation!")));
         await WithCulture("de-DE", system =>
-            Assert.That(system.Accentuate("Die Station."), Is.EqualTo("Die Estation.")));
+            Assert.That(system.Accentuate("Die Station."), Is.EqualTo("Die Station.")));
     }
 
     private async Task WithCulture(string culture, Action<SpanishAccentSystem> assertion)
