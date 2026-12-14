@@ -99,3 +99,6 @@ station-beacon-escape-pod-W = Escape Pod W
 station-beacon-escape-pod-NW = Escape Pod NW
 station-beacon-vox = Vox Break Room
 
+station-beacon-genpop = Gemeinschaftshaft
+station-beacon-cloning = Klonlabor
+station-beacon-virology = Virologie
