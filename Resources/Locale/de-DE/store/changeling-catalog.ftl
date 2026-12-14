@@ -50,6 +50,7 @@ changeling-catalog-horror-form-name = Schreckensform
 changeling-catalog-horror-form-desc = Fügt unserem Verwandlungsmenü ein nahezu unaufhaltsames Ungetüm hinzu. In dieser Gestalt verbrauchen wir fortlaufend DNA-Punkte. Gehen sie aus, werden wir zurückverwandelt und betäubt. Verwandeln wir uns vorher freiwillig zurück, vermeiden wir die Betäubung.
     Für den Kauf müssen wir 3 Körper verschlungen haben.
     Nur einsetzbar, solange wir leben und nicht gefesselt sind.
+    Für die Verwandlung benötigen wir mindestens 10 DNA.
 
 changeling-catalog-health-sense-name = Gesundheitssinn [EXPERIMENTELL]
 changeling-catalog-health-sense-desc = Ermöglicht uns, den Gesundheitszustand aller Personen in unserer Nähe wie mit einem medizinischen HUD wahrzunehmen.
