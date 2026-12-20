@@ -10,7 +10,7 @@
                              VerticalExpand="True"
                              VerticalAlignment="Stretch"/>
             <controls:BoxContainer Name="RightDisplayMap"
-                          VerticalAlignment="Top"
+                          VerticalAlignment="Stretch"
                           HorizontalAlignment="Right"
                           MinWidth="256"
                           Margin="5 0 5 5"
@@ -31,7 +31,7 @@
                                       MinValue="0.0"
                                       MaxValue="1.0"
                                       Value="1.0"/>
-                <controls:BoxContainer Orientation="Vertical">
+                <controls:BoxContainer Orientation="Vertical" VerticalExpand="True">
                 <!-- Normal buttons -->
                 <controls1:StripeBack MinSize="48 48">
                     <controls:Label Name="SettingsLabel" Text="{controls:Loc 'shuttle-console-map-settings'}"
@@ -54,8 +54,7 @@
                     <controls:Label Name="HyperspaceLabel" Text="{controls:Loc 'shuttle-console-map-objects'}"
                            HorizontalAlignment="Center"/>
                 </controls1:StripeBack>
-                <controls:ScrollContainer VerticalExpand="True" HScrollEnabled="False"
-                                 ReturnMeasure="True">
+                <controls:ScrollContainer VerticalExpand="True" HScrollEnabled="False">
                     <controls:BoxContainer Name="HyperspaceDestinations"
                                   Orientation="Vertical"
                                   VerticalExpand="True"/>
