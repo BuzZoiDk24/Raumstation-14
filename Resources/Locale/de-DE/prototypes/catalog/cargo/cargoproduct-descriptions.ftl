@@ -10,3 +10,7 @@ cargoproduct-description-material-plasteel = 30 Plaststahlplatten.
 
 cargoproduct-name-material-silver = Silberbarren
 cargoproduct-description-material-silver = 30 Silberbarren.
+
+# Wissenschaft
+cargoproduct-name-random-artifact = Zufälliges Artefakt
+cargoproduct-description-random-artifact = Ein seltsames Objekt. Wer weiss, was es bewirkt?
