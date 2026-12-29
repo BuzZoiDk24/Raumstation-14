@@ -11,7 +11,6 @@ flatpacker-ui-title = Flatpacker 1001
 flatpacker-ui-materials-label = Materialien
 flatpacker-ui-cost-label = Verpackungskosten
 flatpacker-ui-no-board-label = Keine Platine vorhanden!
-flatpacker-ui-board-invalid-label = [color=red]Ungültige Platine!
-    Herstellung nicht möglich![/color]
+flatpacker-ui-board-invalid-label = [color=red]Lässt sich nicht als Bausatz verpacken![/color]
 flatpacker-ui-insert-board = Setze eine Platine ein, um zu beginnen.
 flatpacker-ui-pack-button = Verpacken

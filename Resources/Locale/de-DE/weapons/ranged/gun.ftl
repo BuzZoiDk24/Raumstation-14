@@ -59,3 +59,5 @@ gun-toggle-on = { CAPITALIZE(DE-ARTICLE($target, "nominative")) } { DE-NAME($tar
 gun-toggle-off = { CAPITALIZE(DE-ARTICLE($target, "nominative")) } { DE-NAME($target, "nominative", "weak") } schaltet sich aus.
 gun-not-anchored = { CAPITALIZE(DE-ARTICLE($target, "nominative")) } { DE-NAME($target, "nominative", "weak") } ist nicht am Boden verankert!
 gun-network-ammo-examine = Der ausgewählte Projektiltyp ist [color=yellow]{$ammo}[/color].
+
+gun-magazine-no-magazine = Kein Magazin!

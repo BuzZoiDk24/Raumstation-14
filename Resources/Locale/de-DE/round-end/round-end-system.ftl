@@ -15,3 +15,6 @@ eta-units-seconds = { $amount ->
     [one] Sekunde
     *[other] Sekunden
 }
+
+round-end-system-mass-casualty-announcement = Wir haben eine automatische Meldung über zahlreiche Opfer erhalten. Ein Evakuierungsshuttle ist unterwegs und trifft in {$time} {$units} ein. Es kann nicht zurückgerufen werden.
+round-end-system-mass-casualty-sender-announcement = Zentralkommando

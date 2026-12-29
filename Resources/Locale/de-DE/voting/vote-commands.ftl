@@ -41,3 +41,5 @@ cmd-cancelvote-help = Usage: cancelvote <id>
 cmd-cancelvote-error-invalid-vote-id = Invalid vote ID
 cmd-cancelvote-error-missing-vote-id = Missing ID
 cmd-cancelvote-arg-id = <id>
+
+cmd-vote-on-execute-error-ineligible = Du darfst an dieser Abstimmung nicht teilnehmen.

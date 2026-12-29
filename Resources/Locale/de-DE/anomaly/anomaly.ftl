@@ -104,6 +104,9 @@ anomaly-behavior-invisibility = Eine Verzerrung von Lichtwellen wurde festgestel
 anomaly-behavior-secret = Störungen festgestellt. Einige Daten sind nicht lesbar
 anomaly-behavior-inconstancy = [color=crimson]Wechselhaftes Verhalten festgestellt. Die Partikeltypen können sich mit der Zeit ändern.[/color]
 anomaly-behavior-fast = [color=crimson]Pulse treten erheblich häufiger auf.[/color]
-anomaly-behavior-strenght = [color=crimson]Die Stärke der Pulse ist erheblich erhöht.[/color]
+anomaly-behavior-strength = [color=crimson]Die Stärke der Pulse ist erheblich erhöht.[/color]
 anomaly-behavior-moving = [color=crimson]Instabile Positionsdaten festgestellt.[/color]
 anomaly-secret-admin = [color=red](FEHLER)[/color]
+
+anomaly-behavior-critical-instability = [color=crimson]Beim nächsten Puls wird die Anomalie überkritisch! Ändere SOFORT ihr Verhalten![/color]
+anomaly-behavior-critical-instability-announcement = Eine Anomalie ist kritisch instabil. Standort: {$location}

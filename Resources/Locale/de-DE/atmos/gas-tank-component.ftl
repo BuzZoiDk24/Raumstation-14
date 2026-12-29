@@ -17,9 +17,9 @@ control-verb-open-control-panel-text = Bedienfeld öffnen
 gas-tank-window-internals-toggle-button = Umschalten
 gas-tank-window-output-pressure-label = Abgabedruck
 gas-tank-window-tank-pressure-text = Druck: {$tankPressure} kPa
-gas-tank-window-internal-text = Atemgasversorgung: {$status}
-gas-tank-window-internal-connected = [color=green]Verbunden[/color]
-gas-tank-window-internal-disconnected = [color=red]Nicht verbunden[/color]
+gas-tank-window-internal-text = Atemgasversorgung:
+gas-tank-window-internal-connected = Verbunden
+gas-tank-window-internal-disconnected = Nicht verbunden
 
 ## Valve
 comp-gas-tank-open-valve = Ventil öffnen

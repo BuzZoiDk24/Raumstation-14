@@ -45,7 +45,7 @@ cargo-console-station-not-found = Keine Station verfügbar
 cargo-console-invalid-product = Ungültige Produkt-ID
 cargo-console-too-many = Zu viele genehmigte Bestellungen
 cargo-console-snip-snip = Bestellmenge an die Kapazität angepasst
-cargo-console-insufficient-funds = Nicht genügend Guthaben (benötigt werden {$cost})
+cargo-console-insufficient-funds = Nicht genügend Guthaben (es fehlen {$missing} von {$cost})
 cargo-console-unfulfilled = Kein Platz für die Lieferung
 cargo-console-trade-station = An {$destination} gesendet
 cargo-console-unlock-approved-order-broadcast = [bold]{$approver}[/bold] hat [bold]{$productName} x{$orderAmount}[/bold] für [bold]{$cost}[/bold] genehmigt
@@ -79,11 +79,11 @@ cargo-funding-alloc-console-label-code = [bold] Kennung [/bold]
 cargo-funding-alloc-console-label-balance = [bold] Guthaben [/bold]
 cargo-funding-alloc-console-label-cut = [bold] Einnahmenanteil (%) [/bold]
 
-cargo-funding-alloc-console-label-primary-cut = Anteil der Versorgung an Einnahmen außerhalb von Tresorkistenverkäufen (%):
-cargo-funding-alloc-console-label-lockbox-cut = Anteil der Versorgung an Tresorkistenverkäufen (%):
+cargo-funding-alloc-console-label-primary-cut = Anteil der Versorgung an Einnahmen außerhalb von Verkäufen über Abteilungstresorkisten (%):
+cargo-funding-alloc-console-label-lockbox-cut = Anteil der Versorgung an Verkäufen über Abteilungstresorkisten (%):
 
-cargo-funding-alloc-console-label-help-non-adjustible = Die Versorgung erhält {$percent}% der Einnahmen außerhalb von Tresorkistenverkäufen. Der Rest wird wie folgt aufgeteilt:
-cargo-funding-alloc-console-label-help-adjustible = Die verbleibenden Einnahmen außerhalb von Tresorkistenverkäufen werden wie folgt aufgeteilt:
+cargo-funding-alloc-console-label-help-non-adjustible = Die Versorgung erhält {$percent} % der Einnahmen außerhalb von Verkäufen über Abteilungstresorkisten. Der Rest wird wie folgt aufgeteilt:
+cargo-funding-alloc-console-label-help-adjustible = Die übrigen Einnahmen außerhalb von Verkäufen über Abteilungstresorkisten werden wie folgt aufgeteilt:
 cargo-funding-alloc-console-button-save = Änderungen speichern
 cargo-funding-alloc-console-label-save-fail = [bold]Ungültige Einnahmenverteilung![/bold] [color=red]({$pos ->
     [1] +
@@ -101,3 +101,7 @@ cargo-acquisition-slip-body = [head=3]Produktinformationen[/head]
     {"[head=3]Kaufinformationen[/head]"}
     {"[bold]Bestellt von:[/bold]"} {$orderer}
     {"[bold]Begründung:[/bold]"} {$reason}
+
+cargo-console-menu-order-row-button-reject = Ablehnen
+cargo-console-menu-order-row-button-approved = Genehmigt
+cargo-console-unlock-canceled-order-broadcast = [bold]{$canceler}[/bold] hat [bold]{$orderAmount}× {$productName}[/bold] im Wert von [bold]{$cost}[/bold] storniert.

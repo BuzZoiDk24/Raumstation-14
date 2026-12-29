@@ -14,3 +14,7 @@ admin-fax-stamp-color = Stamp color:
 admin-fax-send = Send
 admin-fax-lock-page = Lock Page
 admin-fax-lock-page-tooltip = Lock the paper such that it cannot be edited even by things such as cybersun pens.
+
+admin-fax-prototype-placeholder = Entitätsprototyp-ID (optional)
+admin-fax-prototype-tooltip = Druckt die angegebene Entität anstelle des üblichen Faxpapiers.
+admin-fax-prototype-invalid = Unbekannte Entitätsprototyp-ID.

@@ -42,3 +42,6 @@ materials-raw-uranium = Uranerz
 materials-raw-bananium = Bananiumerz
 materials-raw-salt = Steinsalz
 materials-raw-diamond = Rohdiamant
+
+materials-clockwork-glass = Uhrwerkglas
+materials-brass = Messing

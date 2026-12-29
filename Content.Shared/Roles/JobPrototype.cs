@@ -6,6 +6,7 @@ using Content.Shared.Players.PlayTimeTracking;
 using Content.Shared.StatusIcon;
 using Robust.Shared.Enums;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom.Prototype.Array;
 
 namespace Content.Shared.Roles;
 
@@ -13,11 +14,19 @@ namespace Content.Shared.Roles;
 /// Describes information for a single job on the station.
 /// </summary>
 [Prototype]
-public sealed partial class JobPrototype : IPrototype
+public sealed partial class JobPrototype : IPrototype, IInheritingPrototype
 {
     [ViewVariables]
     [IdDataField]
     public string ID { get; private set; } = default!;
+
+    /// <inheritdoc/>
+    [ParentDataField(typeof(AbstractPrototypeIdArraySerializer<JobPrototype>))]
+    public string[]? Parents { get; private set; }
+
+    /// <inheritdoc/>
+    [AbstractDataField, NeverPushInheritance]
+    public bool Abstract { get; private set; }
 
     [DataField(required: true)]
     public ProtoId<PlayTimeTrackerPrototype> PlayTimeTracker = string.Empty;
@@ -131,7 +140,7 @@ public sealed partial class JobPrototype : IPrototype
     [DataField]
     public ProtoId<JobIconPrototype> Icon = "JobIconUnknown";
 
-    [DataField(serverOnly: true)]
+    [DataField(serverOnly: true), AlwaysPushInheritance]
     public JobSpecial[] Special { get; private set; } = Array.Empty<JobSpecial>();
 
     [DataField]
